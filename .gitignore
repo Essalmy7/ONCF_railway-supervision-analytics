@@ -1,0 +1,29 @@
+# Environnements Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Données volumineuses générées localement (optionnel selon préférence)
+# Décommenter si vous ne souhaitez pas versionner les CSV générés
+# data/raw/*.csv
+# data/processed/*.csv
+
+# Logs
+*.log

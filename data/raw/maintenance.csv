@@ -1,0 +1,221 @@
+maintenance_id,asset_id,intervention_date,maintenance_type,duration_minutes,action_performed,result,next_planned_check
+MNT-00206,AST-0043,2025-01-01 20:28:37,Préventive,57,Resserrage des connexions,Partiellement résolu,2025-02-11 20:28:37
+MNT-00193,AST-0055,2025-01-05 19:12:19,Inspection,58,Nettoyage et recalibrage,Intervention reprogrammée,2025-05-01 19:12:19
+MNT-00002,AST-0086,2025-01-10 15:56:25,Corrective,93,Réinitialisation système,Résolu,2025-02-09 15:56:25
+MNT-00082,AST-0089,2025-01-12 09:07:40,Remplacement,131,Remplacement de composant,À surveiller,2025-06-11 09:07:40
+MNT-00202,AST-0009,2025-01-14 21:58:40,Inspection,15,Réinitialisation système,À surveiller,
+MNT-00120,AST-0023,2025-01-17 13:46:05,Corrective,252,Nettoyage et recalibrage,Intervention reprogrammée,2025-03-25 13:46:05
+MNT-00078,AST-0009,2025-01-24 16:21:58,Préventive,69,Réparation câblage,Résolu,2025-07-07 16:21:58
+MNT-00115,AST-0087,2025-01-24 22:31:14,Préventive,32,Réinitialisation système,Partiellement résolu,2025-07-11 22:31:14
+MNT-00092,AST-0100,2025-01-29 04:02:36,Préventive,70,Réinitialisation système,Résolu,2025-05-21 04:02:36
+MNT-00050,AST-0061,2025-02-03 14:30:45,Corrective,155,Réinitialisation système,Résolu,2025-06-17 14:30:45
+MNT-00057,AST-0051,2025-02-07 17:49:56,Corrective,68,Mise à jour firmware,Partiellement résolu,2025-06-28 17:49:56
+MNT-00065,AST-0030,2025-02-10 01:54:45,Corrective,197,Réinitialisation système,Résolu,2025-05-14 01:54:45
+MNT-00189,AST-0113,2025-02-13 21:45:48,Préventive,27,Réparation câblage,Résolu,2025-07-16 21:45:48
+MNT-00159,AST-0086,2025-02-16 12:45:55,Remplacement,157,Mise à jour firmware,Résolu,2025-04-25 12:45:55
+MNT-00210,AST-0076,2025-02-17 20:29:09,Calibration,48,Test de communication,Partiellement résolu,2025-07-26 20:29:09
+MNT-00154,AST-0100,2025-02-19 16:31:32,Inspection,50,Réparation câblage,Intervention reprogrammée,2025-06-14 16:31:32
+MNT-00211,AST-0015,2025-02-22 06:53:54,Diagnostic,15,Remplacement de composant,Résolu,2025-07-12 06:53:54
+MNT-00093,AST-0086,2025-02-22 23:49:18,Diagnostic,70,Test de communication,Partiellement résolu,2025-05-07 23:49:18
+MNT-00160,AST-0077,2025-02-23 08:20:13,Diagnostic,58,Contrôle visuel et fonctionnel,Intervention reprogrammée,2025-07-20 08:20:13
+MNT-00161,AST-0106,2025-02-25 14:56:45,Préventive,43,Réinitialisation système,Résolu,2025-05-11 14:56:45
+MNT-00056,AST-0086,2025-02-26 00:00:58,Corrective,73,Mise à jour firmware,Résolu,2025-05-01 00:00:58
+MNT-00124,AST-0079,2025-02-27 13:19:18,Inspection,52,Réinitialisation système,Intervention reprogrammée,2025-08-20 13:19:18
+MNT-00006,AST-0118,2025-02-28 22:41:54,Corrective,232,Resserrage des connexions,Résolu,2025-05-28 22:41:54
+MNT-00016,AST-0070,2025-03-01 20:34:38,Corrective,226,Réparation câblage,Intervention reprogrammée,2025-06-19 20:34:38
+MNT-00140,AST-0056,2025-03-05 06:24:25,Remplacement,114,Nettoyage et recalibrage,Partiellement résolu,2025-05-26 06:24:25
+MNT-00099,AST-0088,2025-03-07 04:49:26,Inspection,20,Resserrage des connexions,Résolu,2025-06-12 04:49:26
+MNT-00111,AST-0016,2025-03-08 08:16:17,Inspection,20,Test de communication,À surveiller,2025-06-24 08:16:17
+MNT-00119,AST-0058,2025-03-09 03:20:55,Diagnostic,36,Nettoyage et recalibrage,À surveiller,2025-05-10 03:20:55
+MNT-00023,AST-0102,2025-03-10 01:52:14,Corrective,217,Mise à jour firmware,Partiellement résolu,2025-08-07 01:52:14
+MNT-00015,AST-0110,2025-03-12 12:43:52,Corrective,141,Remplacement de composant,À surveiller,2025-05-16 12:43:52
+MNT-00007,AST-0089,2025-03-14 04:32:51,Corrective,76,Resserrage des connexions,Résolu,2025-06-06 04:32:51
+MNT-00208,AST-0019,2025-03-14 20:01:52,Préventive,70,Nettoyage et recalibrage,Résolu,2025-05-31 20:01:52
+MNT-00132,AST-0011,2025-03-14 23:41:15,Corrective,238,Test de communication,Partiellement résolu,2025-07-17 23:41:15
+MNT-00166,AST-0092,2025-03-16 00:18:13,Préventive,20,Nettoyage et recalibrage,Résolu,2025-07-12 00:18:13
+MNT-00033,AST-0113,2025-03-16 09:08:38,Corrective,36,Resserrage des connexions,Résolu,2025-04-17 09:08:38
+MNT-00027,AST-0041,2025-03-20 01:43:45,Corrective,235,Remplacement de composant,Partiellement résolu,2025-09-03 01:43:45
+MNT-00175,AST-0052,2025-03-21 19:21:05,Inspection,55,Remplacement de composant,Résolu,2025-05-15 19:21:05
+MNT-00011,AST-0004,2025-03-22 22:51:12,Corrective,82,Remplacement de composant,Résolu,2025-07-06 22:51:12
+MNT-00100,AST-0081,2025-03-23 10:23:57,Préventive,28,Resserrage des connexions,Résolu,2025-05-19 10:23:57
+MNT-00171,AST-0095,2025-03-24 00:26:08,Inspection,52,Réparation câblage,Résolu,2025-05-02 00:26:08
+MNT-00143,AST-0048,2025-03-28 21:41:16,Préventive,59,Mise à jour firmware,Résolu,2025-08-01 21:41:16
+MNT-00039,AST-0040,2025-04-02 09:42:52,Corrective,115,Réparation câblage,Résolu,2025-05-28 09:42:52
+MNT-00058,AST-0093,2025-04-04 14:12:43,Corrective,151,Réparation câblage,Résolu,2025-07-23 14:12:43
+MNT-00073,AST-0096,2025-04-05 05:59:32,Corrective,51,Nettoyage et recalibrage,Résolu,2025-09-28 05:59:32
+MNT-00079,AST-0065,2025-04-07 18:13:31,Inspection,49,Remplacement de composant,Intervention reprogrammée,2025-08-06 18:13:31
+MNT-00013,AST-0080,2025-04-12 22:55:51,Corrective,34,Mise à jour firmware,Partiellement résolu,2025-09-01 22:55:51
+MNT-00114,AST-0103,2025-04-13 06:05:46,Corrective,164,Nettoyage et recalibrage,À surveiller,2025-10-04 06:05:46
+MNT-00108,AST-0044,2025-04-14 00:26:48,Inspection,34,Nettoyage et recalibrage,Résolu,2025-08-22 00:26:48
+MNT-00084,AST-0064,2025-04-14 12:12:42,Corrective,58,Nettoyage et recalibrage,Résolu,2025-08-21 12:12:42
+MNT-00141,AST-0067,2025-04-15 12:02:26,Inspection,47,Remplacement de composant,À surveiller,2025-05-17 12:02:26
+MNT-00188,AST-0040,2025-04-16 13:40:04,Calibration,64,Test de communication,À surveiller,2025-06-27 13:40:04
+MNT-00024,AST-0038,2025-04-18 14:09:03,Corrective,38,Mise à jour firmware,Résolu,2025-07-24 14:09:03
+MNT-00031,AST-0065,2025-04-22 11:31:22,Corrective,155,Remplacement de composant,Intervention reprogrammée,2025-06-20 11:31:22
+MNT-00010,AST-0023,2025-04-24 20:19:04,Corrective,97,Nettoyage et recalibrage,Résolu,2025-08-30 20:19:04
+MNT-00215,AST-0099,2025-04-25 05:53:46,Corrective,98,Réparation câblage,Résolu,2025-10-03 05:53:46
+MNT-00037,AST-0104,2025-04-25 10:33:59,Corrective,62,Réparation câblage,Partiellement résolu,2025-10-19 10:33:59
+MNT-00104,AST-0068,2025-04-25 12:44:51,Préventive,53,Réinitialisation système,Résolu,2025-07-07 12:44:51
+MNT-00004,AST-0087,2025-04-25 19:23:09,Corrective,170,Remplacement de composant,Partiellement résolu,2025-07-28 19:23:09
+MNT-00183,AST-0107,2025-04-25 23:07:36,Préventive,26,Réinitialisation système,À surveiller,2025-06-04 23:07:36
+MNT-00168,AST-0120,2025-04-26 19:26:47,Diagnostic,73,Resserrage des connexions,Résolu,2025-06-29 19:26:47
+MNT-00216,AST-0087,2025-04-27 02:04:20,Calibration,55,Resserrage des connexions,Partiellement résolu,2025-10-15 02:04:20
+MNT-00035,AST-0031,2025-04-29 15:55:01,Corrective,220,Réinitialisation système,Partiellement résolu,2025-08-05 15:55:01
+MNT-00167,AST-0097,2025-05-02 04:54:38,Préventive,69,Mise à jour firmware,Résolu,2025-06-12 04:54:38
+MNT-00162,AST-0091,2025-05-02 17:13:51,Inspection,15,Test de communication,Résolu,2025-07-14 17:13:51
+MNT-00201,AST-0061,2025-05-03 17:54:25,Préventive,83,Remplacement de composant,Résolu,2025-09-15 17:54:25
+MNT-00081,AST-0079,2025-05-05 21:34:13,Préventive,43,Remplacement de composant,Résolu,2025-07-30 21:34:13
+MNT-00040,AST-0099,2025-05-07 03:31:08,Corrective,146,Resserrage des connexions,Résolu,2025-06-17 03:31:08
+MNT-00186,AST-0108,2025-05-08 15:20:27,Préventive,76,Mise à jour firmware,À surveiller,2025-06-30 15:20:27
+MNT-00107,AST-0032,2025-05-09 14:01:30,Préventive,44,Contrôle visuel et fonctionnel,Partiellement résolu,2025-10-24 14:01:30
+MNT-00009,AST-0021,2025-05-10 23:27:11,Corrective,34,Remplacement de composant,Partiellement résolu,2025-07-09 23:27:11
+MNT-00129,AST-0103,2025-05-12 05:08:24,Calibration,39,Mise à jour firmware,Résolu,2025-10-14 05:08:24
+MNT-00067,AST-0037,2025-05-13 23:03:17,Corrective,119,Remplacement de composant,Intervention reprogrammée,2025-10-05 23:03:17
+MNT-00169,AST-0050,2025-05-14 02:30:05,Diagnostic,77,Resserrage des connexions,Partiellement résolu,2025-07-25 02:30:05
+MNT-00044,AST-0048,2025-05-16 12:14:39,Corrective,69,Mise à jour firmware,Résolu,2025-10-21 12:14:39
+MNT-00085,AST-0040,2025-05-18 19:01:07,Diagnostic,37,Réparation câblage,Résolu,2025-09-06 19:01:07
+MNT-00179,AST-0107,2025-05-20 00:04:23,Inspection,33,Réparation câblage,Résolu,2025-10-24 00:04:23
+MNT-00064,AST-0081,2025-05-21 03:16:06,Corrective,110,Resserrage des connexions,Résolu,2025-06-30 03:16:06
+MNT-00187,AST-0014,2025-05-25 17:05:24,Calibration,31,Réinitialisation système,Résolu,2025-10-18 17:05:24
+MNT-00052,AST-0036,2025-05-26 16:41:05,Corrective,30,Resserrage des connexions,Résolu,2025-09-11 16:41:05
+MNT-00172,AST-0041,2025-05-26 17:02:48,Remplacement,125,Remplacement de composant,Résolu,2025-07-07 17:02:48
+MNT-00071,AST-0030,2025-05-27 09:25:49,Corrective,68,Remplacement de composant,Intervention reprogrammée,2025-08-15 09:25:49
+MNT-00028,AST-0064,2025-05-27 12:51:34,Corrective,172,Remplacement de composant,Résolu,2025-11-03 12:51:34
+MNT-00095,AST-0023,2025-05-27 22:47:43,Préventive,57,Réparation câblage,Résolu,2025-06-26 22:47:43
+MNT-00005,AST-0061,2025-05-28 17:59:48,Corrective,220,Resserrage des connexions,Intervention reprogrammée,2025-08-08 17:59:48
+MNT-00126,AST-0046,2025-05-29 18:13:26,Inspection,51,Test de communication,Résolu,2025-09-06 18:13:26
+MNT-00113,AST-0008,2025-05-31 12:00:52,Préventive,68,Resserrage des connexions,Résolu,2025-07-11 12:00:52
+MNT-00118,AST-0060,2025-06-03 07:50:36,Remplacement,68,Réparation câblage,Résolu,2025-10-25 07:50:36
+MNT-00019,AST-0009,2025-06-03 20:16:58,Corrective,295,Mise à jour firmware,Résolu,2025-10-11 20:16:58
+MNT-00122,AST-0049,2025-06-04 07:37:01,Inspection,32,Test de communication,À surveiller,2025-07-07 07:37:01
+MNT-00069,AST-0013,2025-06-06 07:34:51,Corrective,36,Remplacement de composant,À surveiller,2025-08-31 07:34:51
+MNT-00127,AST-0077,2025-06-06 11:59:22,Préventive,71,Remplacement de composant,Résolu,2025-09-28 11:59:22
+MNT-00134,AST-0004,2025-06-06 15:49:19,Préventive,87,Remplacement de composant,Résolu,2025-08-26 15:49:19
+MNT-00151,AST-0085,2025-06-07 03:08:06,Préventive,24,Nettoyage et recalibrage,Résolu,2025-09-01 03:08:06
+MNT-00116,AST-0058,2025-06-10 18:38:06,Diagnostic,90,Nettoyage et recalibrage,Résolu,2025-10-17 18:38:06
+MNT-00076,AST-0046,2025-06-12 21:57:23,Corrective,258,Réinitialisation système,Résolu,2025-09-12 21:57:23
+MNT-00156,AST-0099,2025-06-13 07:05:18,Calibration,41,Resserrage des connexions,Résolu,2025-09-26 07:05:18
+MNT-00074,AST-0078,2025-06-13 16:02:15,Corrective,232,Nettoyage et recalibrage,Résolu,2025-10-30 16:02:15
+MNT-00018,AST-0086,2025-06-14 17:08:04,Corrective,175,Resserrage des connexions,Résolu,2025-09-29 17:08:04
+MNT-00110,AST-0003,2025-06-16 01:34:35,Préventive,81,Nettoyage et recalibrage,Résolu,2025-09-06 01:34:35
+MNT-00062,AST-0040,2025-06-16 09:06:14,Corrective,238,Remplacement de composant,Résolu,2025-09-07 09:06:14
+MNT-00046,AST-0044,2025-06-19 09:59:44,Corrective,65,Nettoyage et recalibrage,À surveiller,2025-10-06 09:59:44
+MNT-00174,AST-0103,2025-06-22 13:18:33,Préventive,90,Mise à jour firmware,Résolu,2025-08-30 13:18:33
+MNT-00043,AST-0057,2025-06-22 14:50:04,Corrective,194,Réinitialisation système,Résolu,2025-10-11 14:50:04
+MNT-00012,AST-0027,2025-06-26 22:17:06,Corrective,225,Réinitialisation système,Partiellement résolu,2025-08-31 22:17:06
+MNT-00003,AST-0019,2025-06-27 04:36:25,Corrective,133,Resserrage des connexions,Intervention reprogrammée,2025-10-12 04:36:25
+MNT-00054,AST-0090,2025-06-28 03:08:33,Corrective,60,Réinitialisation système,Partiellement résolu,2025-08-20 03:08:33
+MNT-00200,AST-0013,2025-06-28 07:04:18,Corrective,259,Réinitialisation système,À surveiller,2025-11-19 07:04:18
+MNT-00157,AST-0036,2025-06-30 02:33:44,Remplacement,180,Remplacement de composant,À surveiller,2025-12-26 02:33:44
+MNT-00051,AST-0041,2025-07-01 22:16:11,Corrective,149,Mise à jour firmware,Résolu,2025-08-02 22:16:11
+MNT-00142,AST-0112,2025-07-04 02:54:22,Remplacement,225,Réparation câblage,Partiellement résolu,2025-08-05 02:54:22
+MNT-00080,AST-0066,2025-07-06 06:58:58,Corrective,278,Resserrage des connexions,À surveiller,2025-12-11 06:58:58
+MNT-00147,AST-0011,2025-07-07 02:07:39,Préventive,55,Resserrage des connexions,À surveiller,2025-10-11 02:07:39
+MNT-00195,AST-0041,2025-07-07 03:54:36,Préventive,69,Réparation câblage,À surveiller,2025-12-26 03:54:36
+MNT-00049,AST-0021,2025-07-08 08:14:01,Corrective,218,Mise à jour firmware,Intervention reprogrammée,2025-09-26 08:14:01
+MNT-00063,AST-0009,2025-07-11 22:00:00,Corrective,187,Nettoyage et recalibrage,Résolu,2025-09-09 22:00:00
+MNT-00059,AST-0107,2025-07-11 23:12:24,Corrective,197,Réparation câblage,Résolu,2025-10-08 23:12:24
+MNT-00026,AST-0006,2025-07-13 02:38:12,Corrective,176,Resserrage des connexions,Partiellement résolu,2025-11-26 02:38:12
+MNT-00178,AST-0015,2025-07-13 07:15:51,Préventive,45,Mise à jour firmware,À surveiller,2025-10-02 07:15:51
+MNT-00214,AST-0012,2025-07-15 18:38:48,Remplacement,167,Nettoyage et recalibrage,Résolu,2025-11-09 18:38:48
+MNT-00197,AST-0092,2025-07-16 08:13:52,Calibration,74,Test de communication,À surveiller,2025-09-03 08:13:52
+MNT-00199,AST-0095,2025-07-16 20:55:25,Préventive,68,Contrôle visuel et fonctionnel,À surveiller,2025-09-04 20:55:25
+MNT-00177,AST-0092,2025-07-18 16:18:56,Inspection,22,Mise à jour firmware,Résolu,2025-09-13 16:18:56
+MNT-00194,AST-0037,2025-07-21 14:21:34,Corrective,78,Contrôle visuel et fonctionnel,Partiellement résolu,2025-10-22 14:21:34
+MNT-00083,AST-0118,2025-07-25 14:39:59,Préventive,49,Réparation câblage,Résolu,2025-10-24 14:39:59
+MNT-00165,AST-0024,2025-07-27 07:12:52,Préventive,67,Remplacement de composant,À surveiller,2026-01-08 07:12:52
+MNT-00034,AST-0056,2025-07-29 06:12:59,Corrective,284,Réparation câblage,Résolu,2025-11-02 06:12:59
+MNT-00088,AST-0053,2025-07-30 12:58:03,Préventive,82,Remplacement de composant,Résolu,2025-10-27 12:58:03
+MNT-00022,AST-0097,2025-07-30 23:24:46,Corrective,214,Réparation câblage,Résolu,2026-01-21 23:24:46
+MNT-00146,AST-0027,2025-08-07 01:09:34,Inspection,53,Mise à jour firmware,Résolu,2025-10-03 01:09:34
+MNT-00219,AST-0119,2025-08-07 08:49:53,Corrective,243,Mise à jour firmware,À surveiller,2025-12-23 08:49:53
+MNT-00087,AST-0034,2025-08-09 10:53:39,Inspection,51,Nettoyage et recalibrage,À surveiller,2026-01-12 10:53:39
+MNT-00041,AST-0069,2025-08-10 14:41:38,Corrective,155,Remplacement de composant,Résolu,2025-12-16 14:41:38
+MNT-00109,AST-0092,2025-08-11 01:16:51,Corrective,281,Réparation câblage,Résolu,2025-09-10 01:16:51
+MNT-00163,AST-0097,2025-08-12 19:18:31,Calibration,51,Réinitialisation système,Résolu,2025-12-31 19:18:31
+MNT-00158,AST-0016,2025-08-14 08:54:36,Diagnostic,24,Test de communication,À surveiller,2026-01-19 08:54:36
+MNT-00091,AST-0116,2025-08-16 19:35:37,Inspection,24,Réinitialisation système,À surveiller,2025-12-17 19:35:37
+MNT-00001,AST-0107,2025-08-21 10:45:32,Corrective,53,Remplacement de composant,Partiellement résolu,2026-01-15 10:45:32
+MNT-00089,AST-0012,2025-08-22 15:54:13,Préventive,87,Test de communication,Résolu,2025-11-11 15:54:13
+MNT-00021,AST-0045,2025-08-25 06:03:47,Corrective,285,Resserrage des connexions,Partiellement résolu,2026-02-06 06:03:47
+MNT-00191,AST-0071,2025-08-26 10:16:24,Préventive,36,Test de communication,Intervention reprogrammée,2025-10-23 10:16:24
+MNT-00072,AST-0099,2025-08-29 00:06:31,Corrective,95,Remplacement de composant,Intervention reprogrammée,2025-12-21 00:06:31
+MNT-00217,AST-0012,2025-09-03 16:06:12,Préventive,46,Mise à jour firmware,Partiellement résolu,2025-11-05 16:06:12
+MNT-00164,AST-0036,2025-09-04 00:31:54,Corrective,249,Test de communication,Résolu,2025-10-13 00:31:54
+MNT-00077,AST-0041,2025-09-10 23:19:23,Corrective,285,Nettoyage et recalibrage,À surveiller,2026-02-09 23:19:23
+MNT-00155,AST-0004,2025-09-12 03:46:22,Préventive,65,Nettoyage et recalibrage,Partiellement résolu,2025-12-29 03:46:22
+MNT-00148,AST-0015,2025-09-12 19:28:40,Inspection,56,Mise à jour firmware,Résolu,2026-02-21 19:28:40
+MNT-00173,AST-0110,2025-09-15 02:00:24,Préventive,22,Remplacement de composant,Partiellement résolu,2026-01-29 02:00:24
+MNT-00176,AST-0092,2025-09-15 06:47:19,Corrective,100,Contrôle visuel et fonctionnel,À surveiller,2025-11-10 06:47:19
+MNT-00008,AST-0012,2025-09-15 18:39:24,Corrective,69,Réinitialisation système,Partiellement résolu,2026-02-24 18:39:24
+MNT-00032,AST-0013,2025-09-17 15:24:04,Corrective,58,Réparation câblage,Partiellement résolu,2025-11-30 15:24:04
+MNT-00181,AST-0099,2025-09-18 20:04:28,Préventive,34,Test de communication,Résolu,2025-11-10 20:04:28
+MNT-00020,AST-0100,2025-09-22 01:33:06,Corrective,57,Réinitialisation système,Résolu,2025-11-19 01:33:06
+MNT-00137,AST-0072,2025-09-22 13:00:18,Préventive,67,Test de communication,Résolu,2025-12-06 13:00:18
+MNT-00152,AST-0011,2025-09-24 12:56:54,Corrective,273,Resserrage des connexions,Résolu,2025-12-06 12:56:54
+MNT-00070,AST-0099,2025-09-25 03:40:10,Corrective,131,Nettoyage et recalibrage,Résolu,2025-11-15 03:40:10
+MNT-00128,AST-0061,2025-09-26 04:03:16,Préventive,80,Mise à jour firmware,À surveiller,2025-10-31 04:03:16
+MNT-00053,AST-0024,2025-09-26 06:50:23,Corrective,135,Mise à jour firmware,Intervention reprogrammée,2026-02-10 06:50:23
+MNT-00038,AST-0016,2025-09-27 11:47:21,Corrective,284,Nettoyage et recalibrage,Résolu,2025-11-10 11:47:21
+MNT-00096,AST-0021,2025-09-30 15:11:34,Diagnostic,65,Remplacement de composant,Résolu,2026-01-19 15:11:34
+MNT-00075,AST-0062,2025-09-30 21:30:59,Corrective,211,Réinitialisation système,Intervention reprogrammée,2026-01-08 21:30:59
+MNT-00106,AST-0051,2025-10-01 14:27:33,Préventive,41,Contrôle visuel et fonctionnel,Résolu,2025-11-25 14:27:33
+MNT-00136,AST-0111,2025-10-01 15:39:51,Préventive,67,Test de communication,Résolu,2025-12-01 15:39:51
+MNT-00094,AST-0050,2025-10-02 15:25:21,Diagnostic,60,Nettoyage et recalibrage,Partiellement résolu,2025-12-15 15:25:21
+MNT-00218,AST-0013,2025-10-03 21:22:29,Inspection,26,Resserrage des connexions,Partiellement résolu,2026-01-31 21:22:29
+MNT-00029,AST-0093,2025-10-04 08:56:01,Corrective,109,Mise à jour firmware,Résolu,2026-04-02 08:56:01
+MNT-00017,AST-0073,2025-10-04 18:42:25,Corrective,156,Réparation câblage,Partiellement résolu,2026-01-05 18:42:25
+MNT-00205,AST-0106,2025-10-06 07:44:14,Inspection,60,Test de communication,Résolu,2025-12-31 07:44:14
+MNT-00209,AST-0093,2025-10-06 08:56:51,Préventive,73,Remplacement de composant,Intervention reprogrammée,2026-04-04 08:56:51
+MNT-00101,AST-0035,2025-10-07 18:44:28,Préventive,69,Test de communication,Partiellement résolu,2025-12-18 18:44:28
+MNT-00150,AST-0014,2025-10-08 02:50:48,Préventive,83,Mise à jour firmware,Résolu,2026-02-22 02:50:48
+MNT-00036,AST-0066,2025-10-10 22:24:04,Corrective,45,Réparation câblage,À surveiller,2026-01-17 22:24:04
+MNT-00213,AST-0086,2025-10-11 16:42:13,Calibration,26,Contrôle visuel et fonctionnel,Partiellement résolu,
+MNT-00139,AST-0080,2025-10-18 20:49:25,Calibration,25,Mise à jour firmware,Résolu,2025-11-29 20:49:25
+MNT-00198,AST-0096,2025-10-19 19:50:06,Corrective,153,Resserrage des connexions,Intervention reprogrammée,2025-11-30 19:50:06
+MNT-00149,AST-0004,2025-10-25 06:44:18,Préventive,27,Contrôle visuel et fonctionnel,Partiellement résolu,2025-12-29 06:44:18
+MNT-00131,AST-0022,2025-10-28 14:29:27,Calibration,37,Contrôle visuel et fonctionnel,Partiellement résolu,2025-12-19 14:29:27
+MNT-00182,AST-0040,2025-10-30 17:42:39,Corrective,81,Mise à jour firmware,Partiellement résolu,2026-03-25 17:42:39
+MNT-00125,AST-0008,2025-10-30 17:52:59,Préventive,56,Resserrage des connexions,À surveiller,2026-02-04 17:52:59
+MNT-00112,AST-0008,2025-11-01 19:34:47,Préventive,82,Mise à jour firmware,Résolu,2026-04-19 19:34:47
+MNT-00123,AST-0076,2025-11-02 11:10:59,Inspection,52,Contrôle visuel et fonctionnel,Résolu,2026-01-09 11:10:59
+MNT-00045,AST-0012,2025-11-04 19:16:36,Corrective,121,Réinitialisation système,À surveiller,2025-12-15 19:16:36
+MNT-00068,AST-0110,2025-11-05 04:48:25,Corrective,157,Remplacement de composant,Résolu,2026-01-09 04:48:25
+MNT-00190,AST-0113,2025-11-08 13:38:59,Inspection,43,Réparation câblage,Partiellement résolu,2026-03-09 13:38:59
+MNT-00086,AST-0096,2025-11-10 02:25:26,Inspection,37,Remplacement de composant,Partiellement résolu,2026-03-10 02:25:26
+MNT-00090,AST-0004,2025-11-10 04:36:57,Préventive,42,Resserrage des connexions,Résolu,2026-01-16 04:36:57
+MNT-00220,AST-0046,2025-11-10 21:56:47,Préventive,33,Remplacement de composant,Résolu,2025-12-23 21:56:47
+MNT-00048,AST-0078,2025-11-13 21:10:28,Corrective,179,Mise à jour firmware,À surveiller,2026-02-13 21:10:28
+MNT-00117,AST-0014,2025-11-14 20:05:22,Corrective,273,Nettoyage et recalibrage,Résolu,2026-01-03 20:05:22
+MNT-00133,AST-0079,2025-11-15 20:26:12,Préventive,40,Réinitialisation système,Résolu,
+MNT-00060,AST-0095,2025-11-16 19:29:05,Corrective,133,Réinitialisation système,À surveiller,2026-05-14 19:29:05
+MNT-00145,AST-0108,2025-11-17 03:08:01,Inspection,52,Réinitialisation système,Résolu,2026-03-22 03:08:01
+MNT-00204,AST-0054,2025-11-17 12:27:21,Préventive,48,Test de communication,Résolu,2026-04-17 12:27:21
+MNT-00103,AST-0091,2025-11-18 21:02:27,Corrective,145,Réparation câblage,Résolu,2025-12-26 21:02:27
+MNT-00061,AST-0072,2025-11-19 04:05:52,Corrective,109,Remplacement de composant,Résolu,2026-04-17 04:05:52
+MNT-00121,AST-0053,2025-11-20 22:27:04,Inspection,35,Réinitialisation système,Résolu,2026-05-11 22:27:04
+MNT-00030,AST-0080,2025-11-21 12:30:25,Corrective,188,Resserrage des connexions,Résolu,2026-02-20 12:30:25
+MNT-00135,AST-0072,2025-11-22 01:11:17,Préventive,24,Test de communication,Résolu,2026-03-24 01:11:17
+MNT-00212,AST-0013,2025-11-22 18:19:58,Inspection,47,Réparation câblage,Partiellement résolu,2026-02-04 18:19:58
+MNT-00153,AST-0040,2025-11-23 11:19:13,Inspection,50,Réparation câblage,Résolu,2026-04-22 11:19:13
+MNT-00055,AST-0029,2025-11-26 06:10:18,Corrective,148,Mise à jour firmware,Résolu,2026-03-31 06:10:18
+MNT-00047,AST-0027,2025-11-27 01:02:41,Corrective,74,Mise à jour firmware,Résolu,2026-03-31 01:02:41
+MNT-00185,AST-0002,2025-11-27 14:11:12,Calibration,22,Remplacement de composant,À surveiller,2026-02-08 14:11:12
+MNT-00144,AST-0116,2025-11-27 17:21:30,Préventive,52,Nettoyage et recalibrage,Résolu,2026-05-09 17:21:30
+MNT-00184,AST-0048,2025-11-27 23:32:00,Préventive,60,Contrôle visuel et fonctionnel,Partiellement résolu,2026-01-20 23:32:00
+MNT-00042,AST-0094,2025-11-29 23:54:43,Corrective,121,Remplacement de composant,Partiellement résolu,2026-04-15 23:54:43
+MNT-00014,AST-0081,2025-11-30 01:36:15,Corrective,139,Resserrage des connexions,Partiellement résolu,2026-04-14 01:36:15
+MNT-00130,AST-0081,2025-11-30 07:19:40,Inspection,21,Nettoyage et recalibrage,Résolu,2026-04-22 07:19:40
+MNT-00138,AST-0048,2025-12-05 01:28:07,Corrective,209,Resserrage des connexions,Résolu,2026-03-11 01:28:07
+MNT-00102,AST-0114,2025-12-10 12:37:19,Corrective,223,Resserrage des connexions,Résolu,2026-02-03 12:37:19
+MNT-00192,AST-0078,2025-12-11 16:58:30,Corrective,53,Réinitialisation système,Résolu,2026-03-31 16:58:30
+MNT-00105,AST-0076,2025-12-11 20:07:09,Préventive,29,Réinitialisation système,Résolu,2026-05-13 20:07:09
+MNT-00203,AST-0067,2025-12-12 16:26:05,Corrective,135,Test de communication,Intervention reprogrammée,
+MNT-00066,AST-0075,2025-12-12 18:39:16,Corrective,232,Mise à jour firmware,Résolu,2026-03-28 18:39:16
+MNT-00196,AST-0084,2025-12-13 10:37:09,Diagnostic,21,Remplacement de composant,Partiellement résolu,2026-02-21 10:37:09
+MNT-00207,AST-0016,2025-12-15 07:30:02,Préventive,37,Contrôle visuel et fonctionnel,Résolu,2026-03-05 07:30:02
+MNT-00170,AST-0046,2025-12-19 04:52:00,Remplacement,163,Remplacement de composant,Résolu,2026-02-20 04:52:00
+MNT-00025,AST-0108,2025-12-19 16:34:49,Corrective,50,Remplacement de composant,Intervention reprogrammée,2026-04-29 16:34:49
+MNT-00180,AST-0062,2025-12-20 13:08:19,Préventive,81,Resserrage des connexions,Résolu,2026-01-22 13:08:19
+MNT-00097,AST-0033,2025-12-24 16:41:54,Calibration,59,Nettoyage et recalibrage,Partiellement résolu,2026-02-18 16:41:54
+MNT-00098,AST-0067,2025-12-30 18:33:46,Corrective,199,Réinitialisation système,Résolu,2026-04-20 18:33:46

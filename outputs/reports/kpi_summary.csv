@@ -1,0 +1,2 @@
+total_assets,total_incidents,total_maintenance_interventions,critical_incidents_rate_pct,total_delay_minutes,total_affected_trains,avg_incident_duration_minutes,mttr_estimated_minutes,avg_estimated_availability_pct,n_preventive,n_corrective,ratio_preventive_corrective,avg_maintenance_duration,resolution_rate_pct,avg_delay_per_incident_minutes
+120,300,220,20.33,10611.0,1302,135.9,135.9,99.93,57,99,0.58,99.8,54.09,35.4

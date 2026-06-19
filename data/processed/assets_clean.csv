@@ -1,0 +1,121 @@
+asset_id,asset_type,station,line,zone,criticality_level,installation_year,manufacturer,nominal_status,asset_age_years
+AST-0001,Capteur de présence,Casa Port,Casa-Rabat,Centre,Low,2009,Ansaldo STS,En service,16
+AST-0002,Capteur de présence,Settat,Casa-Marrakech,Ouest,Medium,2005,Alstom,En service,20
+AST-0003,Système de communication,Fès,Casa-Fès,Ouest,Low,2022,Hitachi Rail,En service,3
+AST-0004,Système de communication,Mohammedia,Casa-Rabat,Sud,High,2015,Thales,En service,10
+AST-0005,Circuit de voie,Casa Port,Casa-Rabat,Est,Low,2016,Inconnu,En service,9
+AST-0006,Signalisation,Marrakech,Casa-Marrakech,Ouest,Low,2017,Alstom,En service,8
+AST-0007,Capteur de présence,Fès,Casa-Fès,Ouest,Low,2007,Alstom,En service,18
+AST-0008,Circuit de voie,Casa Port,Casa-Rabat,Nord,Medium,2019,Ansaldo STS,En service,6
+AST-0009,Aiguillage,Rabat Ville,Casa-Kénitra,Sud,High,2007,ALSTOM Maroc,En service,18
+AST-0010,Système de communication,Marrakech,Casa-Marrakech,Sud,Medium,2013,Ansaldo STS,En service,12
+AST-0011,Aiguillage,Meknès,Casa-Fès,Nord,Low,2006,Thales,En service,19
+AST-0012,Signalisation,Aïn Sebaâ,Casa-Fès,Sud,High,2017,Ansaldo STS,En service,8
+AST-0013,Circuit de voie,Oasis,Casa-Marrakech,Ouest,Medium,2023,Hitachi Rail,En service partiel,2
+AST-0014,Poste électrique,Rabat Ville,Casa-Rabat,Sud,Medium,2007,Alstom,En service partiel,18
+AST-0015,Aiguillage,Meknès,Casa-Fès,Est,Medium,2017,Hitachi Rail,En service,8
+AST-0016,Poste électrique,Settat,Casa-Marrakech,Ouest,Critical,2005,Ansaldo STS,En service,20
+AST-0017,Capteur de présence,Settat,Casa-Marrakech,Centre,Low,2018,Siemens,En service,7
+AST-0018,Capteur de présence,Marrakech,Casa-Marrakech,Ouest,High,2021,Alstom,En service partiel,4
+AST-0019,Circuit de voie,Meknès,Casa-Fès,Sud,Medium,2010,ALSTOM Maroc,Hors service,15
+AST-0020,Système de communication,Casablanca Voyageurs,Casa-Marrakech,Est,Low,2016,Thales,En service,9
+AST-0021,Aiguillage,Fès,Casa-Fès,Nord,High,2007,ALSTOM Maroc,En service,18
+AST-0022,Aiguillage,Meknès,Casa-Fès,Ouest,Low,2021,ALSTOM Maroc,En service,4
+AST-0023,Aiguillage,Settat,Casa-Marrakech,Centre,Medium,2016,Hitachi Rail,En service partiel,9
+AST-0024,Poste électrique,Casa Port,Casa-Rabat,Sud,Low,2005,ALSTOM Maroc,En service,20
+AST-0025,Système de communication,Aïn Sebaâ,Casa-Rabat,Nord,High,2006,Siemens,En service,19
+AST-0026,Signalisation,Rabat Ville,Casa-Rabat,Ouest,Low,2020,Siemens,En service,5
+AST-0027,Capteur de présence,Fès,Casa-Fès,Sud,High,2018,Siemens,En service,7
+AST-0028,Capteur de présence,Kénitra,Casa-Fès,Est,Medium,2006,Ansaldo STS,En service,19
+AST-0029,Capteur de présence,Casa Port,Casa-Rabat,Est,High,2008,Siemens,En service,17
+AST-0030,Système de communication,Salé,Casa-Rabat,Est,Low,2019,Siemens,En service partiel,6
+AST-0031,Signalisation,Salé,Casa-Rabat,Nord,High,2022,Alstom,Hors service,3
+AST-0032,Aiguillage,Oasis,Casa-El Jadida,Est,Medium,2017,Alstom,En service,8
+AST-0033,Signalisation,Kénitra,Casa-Fès,Est,Medium,2022,Ansaldo STS,En service,3
+AST-0034,Aiguillage,Aïn Sebaâ,Casa-Fès,Sud,Critical,2023,Ansaldo STS,En service,2
+AST-0035,Capteur de présence,Rabat Ville,Casa-Rabat,Nord,Medium,2021,ALSTOM Maroc,En service,4
+AST-0036,Système de communication,Casa Port,Casa-Rabat,Nord,Medium,2012,Hitachi Rail,En service,13
+AST-0037,Système de communication,Aïn Sebaâ,Casa-Rabat,Ouest,Low,2023,ALSTOM Maroc,En service,2
+AST-0038,Circuit de voie,Aïn Sebaâ,Casa-Fès,Sud,Medium,2009,Ansaldo STS,En service,16
+AST-0039,Poste électrique,Rabat Ville,Casa-Rabat,Nord,Medium,2023,Alstom,En service,2
+AST-0040,Aiguillage,Settat,Casa-Marrakech,Sud,Critical,2014,Siemens,En service,11
+AST-0041,Aiguillage,Salé,Casa-Kénitra,Ouest,Critical,2021,Alstom,En service,4
+AST-0042,Système de communication,Mohammedia,Casa-Rabat,Sud,Medium,2008,Ansaldo STS,En service,17
+AST-0043,Circuit de voie,Mohammedia,Casa-Rabat,Centre,Low,2013,ALSTOM Maroc,En service,12
+AST-0044,Signalisation,Casa Port,Casa-Kénitra,Centre,Low,2015,Siemens,En service,10
+AST-0045,Circuit de voie,Oasis,Casa-El Jadida,Ouest,High,2022,Inconnu,En service,3
+AST-0046,Capteur de présence,Oasis,Casa-Marrakech,Centre,Medium,2009,Hitachi Rail,En service,16
+AST-0047,Circuit de voie,Rabat Ville,Casa-Rabat,Centre,Low,2012,Ansaldo STS,En service,13
+AST-0048,Système de communication,Kénitra,Casa-Kénitra,Sud,Critical,2010,Inconnu,En service,15
+AST-0049,Capteur de présence,Rabat Ville,Casa-Kénitra,Sud,Medium,2008,Hitachi Rail,En service partiel,17
+AST-0050,Poste électrique,Aïn Sebaâ,Casa-Rabat,Est,Medium,2012,Siemens,En service,13
+AST-0051,Aiguillage,Kénitra,Casa-Fès,Centre,Critical,2013,Thales,En service,12
+AST-0052,Poste électrique,Meknès,Casa-Fès,Nord,Low,2013,Siemens,En service,12
+AST-0053,Circuit de voie,Casablanca Voyageurs,Casa-Rabat,Ouest,Medium,2015,Hitachi Rail,En service,10
+AST-0054,Système de communication,Casa Port,Casa-Kénitra,Ouest,Low,2006,Ansaldo STS,En service,19
+AST-0055,Système de communication,Settat,Casa-Marrakech,Centre,Medium,2015,ALSTOM Maroc,En service,10
+AST-0056,Signalisation,Marrakech,Casa-Marrakech,Ouest,Medium,2018,Inconnu,En service,7
+AST-0057,Circuit de voie,Settat,Casa-Marrakech,Sud,Medium,2017,Ansaldo STS,En service,8
+AST-0058,Aiguillage,Fès,Casa-Fès,Est,Medium,2005,Thales,En service,20
+AST-0059,Poste électrique,Fès,Casa-Fès,Est,Medium,2011,ALSTOM Maroc,En service,14
+AST-0060,Capteur de présence,Oasis,Casa-Marrakech,Centre,Medium,2015,Alstom,En service,10
+AST-0061,Aiguillage,Meknès,Casa-Fès,Sud,High,2009,Alstom,En service,16
+AST-0062,Poste électrique,Fès,Casa-Fès,Est,Medium,2023,Siemens,En service,2
+AST-0063,Poste électrique,Salé,Casa-Kénitra,Sud,Low,2005,Alstom,En service,20
+AST-0064,Aiguillage,Oasis,Casa-El Jadida,Nord,Medium,2008,Hitachi Rail,En service,17
+AST-0065,Poste électrique,Meknès,Casa-Fès,Est,High,2021,Hitachi Rail,En service,4
+AST-0066,Système de communication,Salé,Casa-Rabat,Est,Medium,2012,Ansaldo STS,En service,13
+AST-0067,Système de communication,Salé,Casa-Rabat,Centre,Medium,2014,Siemens,En service,11
+AST-0068,Circuit de voie,Settat,Casa-Marrakech,Sud,Low,2017,Ansaldo STS,En service,8
+AST-0069,Aiguillage,Casa Port,Casa-Kénitra,Est,Medium,2019,Hitachi Rail,En service,6
+AST-0070,Poste électrique,Kénitra,Casa-Kénitra,Ouest,Medium,2005,Thales,En service,20
+AST-0071,Poste électrique,Kénitra,Casa-Kénitra,Est,Low,2018,Hitachi Rail,En service,7
+AST-0072,Circuit de voie,Meknès,Casa-Fès,Sud,High,2009,ALSTOM Maroc,En service,16
+AST-0073,Poste électrique,Fès,Casa-Fès,Nord,High,2009,Hitachi Rail,En service,16
+AST-0074,Circuit de voie,Kénitra,Casa-Fès,Sud,Medium,2015,Hitachi Rail,En service,10
+AST-0075,Poste électrique,Mohammedia,Casa-Rabat,Est,Low,2022,Alstom,Hors service,3
+AST-0076,Circuit de voie,Aïn Sebaâ,Casa-Rabat,Nord,High,2012,Siemens,En service,13
+AST-0077,Système de communication,Oasis,Casa-Marrakech,Sud,Medium,2008,ALSTOM Maroc,En service partiel,17
+AST-0078,Poste électrique,Marrakech,Casa-Marrakech,Centre,Low,2008,Siemens,Hors service,17
+AST-0079,Signalisation,Fès,Casa-Fès,Centre,Medium,2017,Hitachi Rail,En service partiel,8
+AST-0080,Aiguillage,Casa Port,Casa-Rabat,Nord,High,2014,Ansaldo STS,En service,11
+AST-0081,Signalisation,Fès,Casa-Fès,Centre,Medium,2016,Alstom,En service,9
+AST-0082,Circuit de voie,Casablanca Voyageurs,Casa-El Jadida,Est,Low,2016,Ansaldo STS,En service partiel,9
+AST-0083,Poste électrique,Marrakech,Casa-Marrakech,Est,Low,2021,Ansaldo STS,En service,4
+AST-0084,Système de communication,Salé,Casa-Kénitra,Est,High,2023,Thales,En service,2
+AST-0085,Aiguillage,Casa Port,Casa-Kénitra,Est,Low,2019,ALSTOM Maroc,En service,6
+AST-0086,Poste électrique,Rabat Ville,Casa-Rabat,Est,Critical,2010,Hitachi Rail,En service,15
+AST-0087,Circuit de voie,Rabat Ville,Casa-Kénitra,Ouest,High,2013,ALSTOM Maroc,En service,12
+AST-0088,Aiguillage,Casa Port,Casa-Rabat,Est,Medium,2012,Ansaldo STS,En service,13
+AST-0089,Capteur de présence,Salé,Casa-Kénitra,Nord,Low,2012,Hitachi Rail,En service,13
+AST-0090,Circuit de voie,Meknès,Casa-Fès,Est,Medium,2016,Hitachi Rail,Hors service,9
+AST-0091,Système de communication,Rabat Ville,Casa-Kénitra,Est,Medium,2013,Siemens,En service,12
+AST-0092,Aiguillage,Rabat Ville,Casa-Rabat,Ouest,Critical,2010,Siemens,En service,15
+AST-0093,Poste électrique,Mohammedia,Casa-Kénitra,Nord,High,2014,Siemens,En service,11
+AST-0094,Circuit de voie,Casablanca Voyageurs,Casa-Fès,Centre,Low,2006,ALSTOM Maroc,En service,19
+AST-0095,Aiguillage,Meknès,Casa-Fès,Nord,Critical,2023,Thales,En service,2
+AST-0096,Poste électrique,Rabat Ville,Casa-Rabat,Nord,Medium,2020,Alstom,En service,5
+AST-0097,Poste électrique,Salé,Casa-Rabat,Ouest,High,2006,Siemens,En service,19
+AST-0098,Système de communication,Mohammedia,Casa-Rabat,Sud,Low,2018,ALSTOM Maroc,En service,7
+AST-0099,Système de communication,Aïn Sebaâ,Casa-Fès,Est,Critical,2014,ALSTOM Maroc,Hors service,11
+AST-0100,Circuit de voie,Fès,Casa-Fès,Ouest,Critical,2008,Siemens,En service,17
+AST-0101,Circuit de voie,Meknès,Casa-Fès,Sud,Low,2022,Alstom,En service,3
+AST-0102,Poste électrique,Salé,Casa-Kénitra,Centre,Low,2014,Ansaldo STS,En service,11
+AST-0103,Poste électrique,Casa Port,Casa-Rabat,Centre,High,2023,Ansaldo STS,En service,2
+AST-0104,Aiguillage,Kénitra,Casa-Kénitra,Ouest,Low,2009,Thales,En service,16
+AST-0105,Signalisation,Casablanca Voyageurs,Casa-Fès,Centre,Medium,2023,Thales,En service,2
+AST-0106,Poste électrique,Marrakech,Casa-Marrakech,Est,Critical,2021,ALSTOM Maroc,En service,4
+AST-0107,Signalisation,Fès,Casa-Fès,Est,High,2013,Alstom,En service,12
+AST-0108,Capteur de présence,Fès,Casa-Fès,Centre,Medium,2010,Hitachi Rail,En service,15
+AST-0109,Poste électrique,Mohammedia,Casa-Rabat,Ouest,Medium,2020,Alstom,En service,5
+AST-0110,Poste électrique,Rabat Ville,Casa-Kénitra,Nord,Critical,2015,Hitachi Rail,En service,10
+AST-0111,Circuit de voie,Meknès,Casa-Fès,Ouest,Low,2014,Thales,En service,11
+AST-0112,Signalisation,Kénitra,Casa-Kénitra,Ouest,Medium,2006,Siemens,En service,19
+AST-0113,Système de communication,Salé,Casa-Kénitra,Nord,Low,2022,Siemens,En service partiel,3
+AST-0114,Poste électrique,Marrakech,Casa-Marrakech,Nord,Low,2012,Ansaldo STS,En service,13
+AST-0115,Système de communication,Casablanca Voyageurs,Casa-El Jadida,Nord,Low,2008,Hitachi Rail,En service partiel,17
+AST-0116,Capteur de présence,Oasis,Casa-El Jadida,Centre,Medium,2013,Hitachi Rail,En service,12
+AST-0117,Poste électrique,Aïn Sebaâ,Casa-Fès,Ouest,Low,2011,ALSTOM Maroc,En service,14
+AST-0118,Aiguillage,Casa Port,Casa-Kénitra,Est,Medium,2021,Thales,En service,4
+AST-0119,Circuit de voie,Marrakech,Casa-Marrakech,Ouest,Medium,2020,Siemens,En service,5
+AST-0120,Poste électrique,Rabat Ville,Casa-Kénitra,Ouest,High,2017,Hitachi Rail,En service partiel,8

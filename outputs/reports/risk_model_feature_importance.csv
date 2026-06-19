@@ -1,0 +1,15 @@
+feature,coefficient
+past_incidents_count,2.0559642690211324
+criticality_level_numeric,0.9812834188732821
+alarm_rate,0.2208057075361478
+asset_age_years,0.21283775694978183
+type_Aiguillage,0.16802755517516338
+type_Poste électrique,0.09062838994489093
+avg_temperature,0.07580508688678037
+avg_signal_quality,0.01977532675955895
+type_Système de communication,0.01896203088471676
+type_Circuit de voie,-0.056137216989494525
+type_Capteur de présence,-0.12813474007219763
+type_Signalisation,-0.15484891921150687
+avg_response_time,-0.19194230506312823
+past_corrective_count,-0.2538852930542103

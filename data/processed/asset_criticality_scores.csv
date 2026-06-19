@@ -1,0 +1,121 @@
+asset_id,asset_type,station,line,criticality_level,incidents_count,total_downtime_minutes,total_delay_minutes,estimated_availability,criticality_score,priority_level
+AST-0040,Aiguillage,Settat,Casa-Marrakech,Critical,9,2137.0,564.0,99.59,100.0,Critical
+AST-0041,Aiguillage,Salé,Casa-Kénitra,Critical,6,1117.0,436.0,99.79,69.48,Critical
+AST-0016,Poste électrique,Settat,Casa-Marrakech,Critical,7,981.0,352.0,99.81,68.48,Critical
+AST-0045,Circuit de voie,Oasis,Casa-El Jadida,High,7,1088.0,363.0,99.79,65.37,Critical
+AST-0110,Poste électrique,Rabat Ville,Casa-Kénitra,Critical,5,1105.0,392.0,99.79,63.86,Critical
+AST-0106,Poste électrique,Marrakech,Casa-Marrakech,Critical,7,947.0,235.0,99.82,63.85,Critical
+AST-0099,Système de communication,Aïn Sebaâ,Casa-Fès,Critical,5,1305.0,295.0,99.75,63.23,Critical
+AST-0061,Aiguillage,Meknès,Casa-Fès,High,7,711.0,352.0,99.86,59.69,Critical
+AST-0097,Poste électrique,Salé,Casa-Rabat,High,7,956.0,227.0,99.82,58.69,Critical
+AST-0048,Système de communication,Kénitra,Casa-Kénitra,Critical,4,1246.0,225.0,99.76,56.03,Critical
+AST-0031,Signalisation,Salé,Casa-Rabat,High,5,848.0,342.0,99.84,53.48,Critical
+AST-0080,Aiguillage,Casa Port,Casa-Rabat,High,5,1004.0,265.0,99.81,52.94,Critical
+AST-0086,Poste électrique,Rabat Ville,Casa-Rabat,Critical,5,575.0,293.0,99.89,52.91,Critical
+AST-0107,Signalisation,Fès,Casa-Fès,High,6,798.0,200.0,99.85,51.63,Critical
+AST-0021,Aiguillage,Fès,Casa-Fès,High,5,698.0,298.0,99.87,49.81,Critical
+AST-0051,Aiguillage,Kénitra,Casa-Fès,Critical,4,500.0,297.0,99.9,48.11,Critical
+AST-0073,Poste électrique,Fès,Casa-Fès,High,5,881.0,165.0,99.83,47.66,Critical
+AST-0025,Système de communication,Aïn Sebaâ,Casa-Rabat,High,5,882.0,137.0,99.83,46.68,Critical
+AST-0087,Circuit de voie,Rabat Ville,Casa-Kénitra,High,6,357.0,130.0,99.93,42.95,Critical
+AST-0064,Aiguillage,Oasis,Casa-El Jadida,Medium,5,647.0,203.0,99.88,40.73,Critical
+AST-0100,Circuit de voie,Fès,Casa-Fès,Critical,2,735.0,168.0,99.86,39.05,Critical
+AST-0002,Capteur de présence,Settat,Casa-Marrakech,Medium,4,769.0,181.0,99.85,37.77,Critical
+AST-0034,Aiguillage,Aïn Sebaâ,Casa-Fès,Critical,4,335.0,52.0,99.94,37.1,Critical
+AST-0027,Capteur de présence,Fès,Casa-Fès,High,4,404.0,158.0,99.92,36.83,Critical
+AST-0095,Aiguillage,Meknès,Casa-Fès,Critical,3,418.0,93.0,99.92,35.83,Critical
+AST-0103,Poste électrique,Casa Port,Casa-Rabat,High,2,735.0,167.0,99.86,34.02,Critical
+AST-0076,Circuit de voie,Aïn Sebaâ,Casa-Rabat,High,3,415.0,136.0,99.92,32.32,Critical
+AST-0004,Système de communication,Mohammedia,Casa-Rabat,High,4,331.0,57.0,99.94,32.22,Critical
+AST-0072,Circuit de voie,Meknès,Casa-Fès,High,2,640.0,149.0,99.88,32.05,Critical
+AST-0014,Poste électrique,Rabat Ville,Casa-Rabat,Medium,5,325.0,81.0,99.94,31.88,Critical
+AST-0019,Circuit de voie,Meknès,Casa-Fès,Medium,4,400.0,113.0,99.92,30.18,High
+AST-0090,Circuit de voie,Meknès,Casa-Fès,Medium,4,485.0,76.0,99.91,30.06,High
+AST-0092,Aiguillage,Rabat Ville,Casa-Rabat,Critical,2,291.0,66.0,99.94,29.2,High
+AST-0012,Signalisation,Aïn Sebaâ,Casa-Fès,High,3,302.0,90.0,99.94,29.1,High
+AST-0066,Système de communication,Salé,Casa-Rabat,Medium,4,415.0,76.0,99.92,29.08,High
+AST-0029,Capteur de présence,Casa Port,Casa-Rabat,High,3,245.0,95.0,99.95,28.47,High
+AST-0013,Circuit de voie,Oasis,Casa-Marrakech,Medium,4,271.0,91.0,99.95,27.59,High
+AST-0065,Poste électrique,Meknès,Casa-Fès,High,2,346.0,104.0,99.93,26.32,High
+AST-0008,Circuit de voie,Casa Port,Casa-Rabat,Medium,3,412.0,104.0,99.92,26.14,High
+AST-0084,Système de communication,Salé,Casa-Kénitra,High,2,306.0,101.0,99.94,25.66,High
+AST-0009,Aiguillage,Rabat Ville,Casa-Kénitra,High,2,259.0,97.0,99.95,24.85,High
+AST-0069,Aiguillage,Casa Port,Casa-Kénitra,Medium,2,449.0,144.0,99.91,24.19,High
+AST-0010,Système de communication,Marrakech,Casa-Marrakech,Medium,2,522.0,111.0,99.9,24.04,High
+AST-0081,Signalisation,Fès,Casa-Fès,Medium,3,297.0,85.5,99.94,23.87,High
+AST-0093,Poste électrique,Mohammedia,Casa-Kénitra,High,2,301.0,49.0,99.94,23.74,High
+AST-0116,Capteur de présence,Oasis,Casa-El Jadida,Medium,4,127.0,38.0,99.98,23.69,High
+AST-0078,Poste électrique,Marrakech,Casa-Marrakech,Low,5,114.0,70.0,99.98,23.53,High
+AST-0035,Capteur de présence,Rabat Ville,Casa-Rabat,Medium,3,282.0,57.0,99.95,22.65,High
+AST-0094,Circuit de voie,Casablanca Voyageurs,Casa-Fès,Low,4,303.0,78.0,99.94,22.58,High
+AST-0046,Capteur de présence,Oasis,Casa-Marrakech,Medium,3,271.0,47.0,99.95,22.14,High
+AST-0108,Capteur de présence,Fès,Casa-Fès,Medium,3,203.0,42.0,99.96,21.01,High
+AST-0018,Capteur de présence,Marrakech,Casa-Marrakech,High,2,106.0,29.0,99.98,20.29,High
+AST-0062,Poste électrique,Fès,Casa-Fès,Medium,3,164.0,35.0,99.97,20.21,High
+AST-0037,Système de communication,Aïn Sebaâ,Casa-Rabat,Low,4,195.0,51.0,99.96,20.1,High
+AST-0007,Capteur de présence,Fès,Casa-Fès,Low,3,343.0,102.0,99.93,20.1,High
+AST-0096,Poste électrique,Rabat Ville,Casa-Rabat,Medium,2,246.0,97.0,99.95,19.67,High
+AST-0023,Aiguillage,Settat,Casa-Marrakech,Medium,3,127.0,19.0,99.98,19.12,High
+AST-0113,Système de communication,Salé,Casa-Kénitra,Low,2,420.0,123.5,99.92,18.05,High
+AST-0039,Poste électrique,Rabat Ville,Casa-Rabat,Medium,2,121.0,94.0,99.98,17.81,High
+AST-0032,Aiguillage,Oasis,Casa-El Jadida,Medium,2,159.0,78.0,99.97,17.78,High
+AST-0079,Signalisation,Fès,Casa-Fès,Medium,3,34.0,15.0,99.99,17.68,Medium
+AST-0067,Système de communication,Salé,Casa-Rabat,Medium,2,225.0,49.0,99.96,17.67,Medium
+AST-0120,Poste électrique,Rabat Ville,Casa-Kénitra,High,1,0.0,106.0,100.0,17.65,Medium
+AST-0036,Système de communication,Casa Port,Casa-Rabat,Medium,2,153.0,71.0,99.97,17.44,Medium
+AST-0028,Capteur de présence,Kénitra,Casa-Fès,Medium,1,273.0,118.0,99.95,16.91,Medium
+AST-0104,Aiguillage,Kénitra,Casa-Kénitra,Low,2,211.0,145.0,99.96,15.88,Medium
+AST-0117,Poste électrique,Aïn Sebaâ,Casa-Fès,Low,3,208.0,35.0,99.96,15.83,Medium
+AST-0109,Poste électrique,Mohammedia,Casa-Rabat,Medium,2,116.0,25.0,99.98,15.29,Medium
+AST-0038,Circuit de voie,Aïn Sebaâ,Casa-Fès,Medium,2,106.0,21.0,99.98,15.01,Medium
+AST-0074,Circuit de voie,Kénitra,Casa-Fès,Medium,2,116.0,10.0,99.98,14.76,Medium
+AST-0119,Circuit de voie,Marrakech,Casa-Marrakech,Medium,2,59.0,30.0,99.99,14.67,Medium
+AST-0102,Poste électrique,Salé,Casa-Kénitra,Low,3,24.0,58.0,100.0,14.06,Medium
+AST-0111,Circuit de voie,Meknès,Casa-Fès,Low,3,90.0,22.0,99.98,13.71,Medium
+AST-0070,Poste électrique,Kénitra,Casa-Kénitra,Medium,2,50.0,5.0,99.99,13.66,Medium
+AST-0030,Système de communication,Salé,Casa-Rabat,Low,3,63.0,3.0,99.99,12.66,Medium
+AST-0005,Circuit de voie,Casa Port,Casa-Rabat,Low,2,240.0,34.0,99.95,12.35,Medium
+AST-0077,Système de communication,Oasis,Casa-Marrakech,Medium,1,119.0,24.0,99.98,11.41,Medium
+AST-0053,Circuit de voie,Casablanca Voyageurs,Casa-Rabat,Medium,1,119.0,23.0,99.98,11.38,Medium
+AST-0075,Poste électrique,Mohammedia,Casa-Rabat,Low,2,143.0,44.0,99.97,11.35,Medium
+AST-0091,Système de communication,Rabat Ville,Casa-Kénitra,Medium,1,106.0,21.0,99.98,11.12,Medium
+AST-0058,Aiguillage,Fès,Casa-Fès,Medium,1,93.0,24.0,99.98,11.05,Medium
+AST-0089,Capteur de présence,Salé,Casa-Kénitra,Low,2,159.0,25.0,99.97,10.9,Medium
+AST-0112,Signalisation,Kénitra,Casa-Kénitra,Medium,1,93.0,18.0,99.98,10.83,Medium
+AST-0057,Circuit de voie,Settat,Casa-Marrakech,Medium,1,74.0,25.0,99.99,10.81,Medium
+AST-0060,Capteur de présence,Oasis,Casa-Marrakech,Medium,1,63.0,29.0,99.99,10.8,Medium
+AST-0033,Signalisation,Kénitra,Casa-Fès,Medium,1,58.0,30.0,99.99,10.77,Medium
+AST-0063,Poste électrique,Salé,Casa-Kénitra,Low,2,145.0,25.0,99.97,10.7,Medium
+AST-0105,Signalisation,Casablanca Voyageurs,Casa-Fès,Medium,1,69.0,20.0,99.99,10.57,Medium
+AST-0056,Signalisation,Marrakech,Casa-Marrakech,Medium,1,28.0,10.0,99.99,9.64,Medium
+AST-0050,Poste électrique,Aïn Sebaâ,Casa-Rabat,Medium,1,28.0,8.0,99.99,9.57,Medium
+AST-0015,Aiguillage,Meknès,Casa-Fès,Medium,1,38.0,4.0,99.99,9.56,Low
+AST-0118,Aiguillage,Casa Port,Casa-Kénitra,Medium,1,37.0,0.0,99.99,9.41,Low
+AST-0082,Circuit de voie,Casablanca Voyageurs,Casa-El Jadida,Low,1,104.0,42.0,99.98,6.84,Low
+AST-0098,Système de communication,Mohammedia,Casa-Rabat,Low,1,100.0,25.0,99.98,6.18,Low
+AST-0043,Circuit de voie,Mohammedia,Casa-Rabat,Low,1,89.0,20.0,99.98,5.85,Low
+AST-0024,Poste électrique,Casa Port,Casa-Rabat,Low,1,84.0,19.0,99.98,5.74,Low
+AST-0006,Signalisation,Marrakech,Casa-Marrakech,Low,1,76.0,15.0,99.99,5.49,Low
+AST-0042,Système de communication,Mohammedia,Casa-Rabat,Medium,0,0.0,0.0,100.0,5.0,Low
+AST-0088,Aiguillage,Casa Port,Casa-Rabat,Medium,0,0.0,0.0,100.0,5.0,Low
+AST-0049,Capteur de présence,Rabat Ville,Casa-Kénitra,Medium,0,0.0,0.0,100.0,5.0,Low
+AST-0055,Système de communication,Settat,Casa-Marrakech,Medium,0,0.0,0.0,100.0,5.0,Low
+AST-0059,Poste électrique,Fès,Casa-Fès,Medium,0,0.0,0.0,100.0,5.0,Low
+AST-0044,Signalisation,Casa Port,Casa-Kénitra,Low,1,29.0,6.0,99.99,4.51,Low
+AST-0114,Poste électrique,Marrakech,Casa-Marrakech,Low,1,22.0,7.0,100.0,4.45,Low
+AST-0052,Poste électrique,Meknès,Casa-Fès,Low,1,13.0,10.0,100.0,4.43,Low
+AST-0068,Circuit de voie,Settat,Casa-Marrakech,Low,1,19.0,7.0,100.0,4.4,Low
+AST-0003,Système de communication,Fès,Casa-Fès,Low,1,29.0,1.0,99.99,4.33,Low
+AST-0085,Aiguillage,Casa Port,Casa-Kénitra,Low,1,8.0,6.0,100.0,4.21,Low
+AST-0011,Aiguillage,Meknès,Casa-Fès,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0017,Capteur de présence,Settat,Casa-Marrakech,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0020,Système de communication,Casablanca Voyageurs,Casa-Marrakech,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0022,Aiguillage,Meknès,Casa-Fès,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0054,Système de communication,Casa Port,Casa-Kénitra,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0047,Circuit de voie,Rabat Ville,Casa-Rabat,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0026,Signalisation,Rabat Ville,Casa-Rabat,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0001,Capteur de présence,Casa Port,Casa-Rabat,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0083,Poste électrique,Marrakech,Casa-Marrakech,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0071,Poste électrique,Kénitra,Casa-Kénitra,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0101,Circuit de voie,Meknès,Casa-Fès,Low,0,0.0,0.0,100.0,0.0,Low
+AST-0115,Système de communication,Casablanca Voyageurs,Casa-El Jadida,Low,0,0.0,0.0,100.0,0.0,Low

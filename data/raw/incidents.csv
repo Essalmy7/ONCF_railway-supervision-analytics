@@ -1,0 +1,301 @@
+incident_id,asset_id,start_time,end_time,incident_type,severity,root_cause,delay_minutes,affected_trains,status
+INC-00001,AST-0046,2025-12-04 17:16:30,2025-12-04 17:36:30,Défaut capteur,Low,Conditions climatiques,3.0,1,Clôturé
+INC-00002,AST-0113,2025-10-17 05:09:18,2025-10-17 06:17:18,Blocage aiguillage,Medium,Maintenance insuffisante,30.0,2,Clôturé
+INC-00003,AST-0090,2025-01-15 09:02:52,2025-01-15 09:44:52,Signal instable,Low,Cause indéterminée,1.0,1,Clôturé
+INC-00004,AST-0073,2025-12-20 13:55:53,2025-12-20 15:31:53,Blocage aiguillage,High,Cause indéterminée,56.0,3,Clôturé
+INC-00005,AST-0021,2025-10-31 12:20:37,2025-10-31 17:13:37,Défaut capteur,Critical,Maintenance insuffisante,80.0,14,Clôturé
+INC-00006,AST-0021,2025-05-08 14:27:11,,Blocage aiguillage,Critical,Défaut mécanique,110.0,15,En cours
+INC-00007,AST-0009,2025-07-09 12:00:00,2025-07-09 14:18:00,Défaut capteur,Critical,Usure,60.0,14,Clôturé
+INC-00008,AST-0104,2025-04-22 14:33:59,2025-04-22 17:19:59,Blocage aiguillage,Critical,Usure,127.0,14,Clôturé
+INC-00009,AST-0074,2025-02-09 00:47:43,2025-02-09 02:35:43,Signal instable,Medium,Usure,6.0,3,Clôturé
+INC-00010,AST-0087,2025-04-24 22:23:09,2025-04-24 23:38:09,Défaut alimentation,Medium,Défaut électrique,21.0,4,Clôturé
+INC-00011,AST-0004,2025-11-04 18:49:00,2025-11-04 19:31:00,Perte de communication,Medium,Problème de communication,17.0,2,Clôturé
+INC-00012,AST-0117,2025-08-15 11:25:06,2025-08-15 11:59:06,Surchauffe,Low,Défaut mécanique,7.0,1,Clôturé
+INC-00013,AST-0100,2025-12-16 02:26:05,2025-12-16 06:53:05,Surchauffe,Critical,Problème de communication,50.0,5,Clôturé
+INC-00014,AST-0028,2025-05-15 04:54:18,2025-05-15 09:27:18,Surchauffe,Critical,Conditions climatiques,118.0,8,Clôturé
+INC-00015,AST-0025,2025-04-28 07:58:41,2025-04-28 09:07:41,Dégradation de signal,Medium,Conditions climatiques,8.0,2,Clôturé
+INC-00016,AST-0025,2025-05-20 09:44:30,2025-05-20 13:43:30,Signal instable,High,Usure,57.0,5,Clôturé
+INC-00017,AST-0039,2025-08-08 18:50:26,,Défaut capteur,High,Maintenance insuffisante,46.0,8,En cours
+INC-00018,AST-0065,2025-04-22 03:31:22,2025-04-22 07:28:22,Défaut capteur,Critical,Cause indéterminée,75.0,7,Clôturé
+INC-00019,AST-0052,2025-08-30 03:07:30,2025-08-30 03:20:30,Surchauffe,Low,Usure,10.0,2,Clôturé
+INC-00020,AST-0037,2025-11-03 06:22:56,,Signal instable,Low,Maintenance insuffisante,2.0,0,En cours
+INC-00021,AST-0076,2025-05-07 21:14:34,2025-05-07 22:58:34,Défaut alimentation,High,,49.0,4,Clôturé
+INC-00022,AST-0019,2025-12-21 18:18:56,2025-12-21 18:59:56,Signal instable,Medium,Cause indéterminée,20.0,3,Clôturé
+INC-00023,AST-0037,2025-05-12 13:03:17,2025-05-12 16:02:17,Perte de communication,High,Défaut électrique,29.0,8,Clôturé
+INC-00024,AST-0045,2025-09-19 21:55:17,2025-09-20 04:40:17,Signal instable,Critical,Usure,131.0,10,Clôturé
+INC-00025,AST-0056,2025-07-28 09:12:59,2025-07-28 09:40:59,Surchauffe,Low,Maintenance insuffisante,10.0,1,Clôturé
+INC-00026,AST-0095,2025-11-16 09:29:05,2025-11-16 14:39:05,Perte de communication,Critical,Maintenance insuffisante,59.0,11,Clôturé
+INC-00027,AST-0027,2025-12-10 09:39:57,2025-12-10 14:26:57,Défaut capteur,Critical,Défaut électrique,112.0,5,Clôturé
+INC-00028,AST-0063,2025-06-30 07:17:13,2025-06-30 09:34:13,Surchauffe,High,Conditions climatiques,22.0,3,Clôturé
+INC-00029,AST-0073,2025-01-15 10:50:31,2025-01-15 12:13:31,Perte de communication,Medium,Usure,12.0,2,Clôturé
+INC-00030,AST-0008,2025-05-25 02:04:40,2025-05-25 06:02:40,Défaut capteur,High,Conditions climatiques,52.0,7,Clôturé
+INC-00031,AST-0075,2025-12-10 20:39:16,,Dégradation de signal,Low,Conditions climatiques,9.0,1,En cours
+INC-00032,AST-0023,2025-04-19 15:22:01,,Défaut alimentation,Low,Conditions climatiques,7.0,0,En cours
+INC-00033,AST-0010,2025-02-08 14:03:07,2025-02-08 19:11:07,Défaut capteur,Critical,Maintenance insuffisante,75.0,4,Clôturé
+INC-00034,AST-0113,2025-03-15 17:08:38,2025-03-15 23:00:38,Perte de communication,Critical,Maintenance insuffisante,,14,Clôturé
+INC-00035,AST-0116,2025-01-09 07:03:57,2025-01-09 07:29:57,Défaut alimentation,Low,Défaut électrique,9.0,0,Clôturé
+INC-00036,AST-0097,2025-10-25 03:47:01,2025-10-25 07:17:01,Défaut alimentation,High,Cause indéterminée,29.0,4,Clôturé
+INC-00037,AST-0039,2025-11-03 06:41:33,2025-11-03 08:42:33,Signal instable,Critical,Cause indéterminée,48.0,6,Clôturé
+INC-00038,AST-0014,2025-11-07 02:41:17,2025-11-07 02:47:17,Défaut alimentation,Low,Usure,5.0,0,Clôturé
+INC-00039,AST-0085,2025-01-07 03:05:25,2025-01-07 03:13:25,Défaut alimentation,Low,,6.0,2,Clôturé
+INC-00040,AST-0053,2025-01-25 16:24:13,2025-01-25 18:23:13,Signal instable,Medium,Problème de communication,23.0,1,Clôturé
+INC-00041,AST-0016,2025-03-28 00:59:36,2025-03-28 03:21:36,Surchauffe,Critical,Cause indéterminée,146.0,14,Clôturé
+INC-00042,AST-0061,2025-06-27 21:15:56,2025-06-27 22:22:56,Perte de communication,High,Conditions climatiques,40.0,5,Clôturé
+INC-00043,AST-0006,2025-07-10 09:38:12,2025-07-10 10:54:12,Perte de communication,Medium,Usure,15.0,2,Clôturé
+INC-00044,AST-0108,2025-04-17 19:20:05,2025-04-17 20:54:05,Défaut capteur,Medium,Maintenance insuffisante,15.0,4,Réouvert
+INC-00045,AST-0034,2025-07-26 01:08:53,2025-07-26 04:17:53,Défaut capteur,High,Conditions climatiques,21.0,8,Clôturé
+INC-00046,AST-0081,2025-11-28 04:36:15,2025-11-28 07:57:15,Surchauffe,High,Cause indéterminée,,5,Clôturé
+INC-00047,AST-0040,2025-03-30 17:42:52,2025-03-30 20:38:52,Blocage aiguillage,High,Conditions climatiques,21.0,4,Clôturé
+INC-00048,AST-0064,2025-09-16 07:15:16,,Surchauffe,Medium,Conditions climatiques,7.0,1,En cours
+INC-00049,AST-0067,2025-02-06 04:58:03,2025-02-06 06:53:03,Surchauffe,Medium,Défaut mécanique,30.0,2,Clôturé
+INC-00050,AST-0025,2025-08-16 18:15:02,2025-08-17 01:02:02,Signal instable,Critical,Maintenance insuffisante,45.0,10,Clôturé
+INC-00051,AST-0117,2025-09-16 09:25:23,2025-09-16 12:13:23,Dégradation de signal,High,Maintenance insuffisante,18.0,4,Clôturé
+INC-00052,AST-0095,2025-05-17 13:34:48,2025-05-17 14:58:48,Défaut alimentation,Medium,Défaut électrique,26.0,4,Clôturé
+INC-00053,AST-0111,2025-02-12 00:40:06,2025-02-12 01:20:06,Signal instable,Low,Usure,4.0,2,Clôturé
+INC-00054,AST-0107,2025-06-16 15:37:03,2025-06-16 22:55:03,Défaut capteur,Critical,Maintenance insuffisante,112.0,12,Clôturé
+INC-00055,AST-0073,2025-12-27 19:41:35,2025-12-27 23:38:35,Signal instable,High,Usure,26.0,4,Clôturé
+INC-00056,AST-0110,2025-04-30 23:56:45,2025-05-01 04:55:45,Perte de communication,Critical,Défaut électrique,141.0,6,Clôturé
+INC-00057,AST-0013,2025-06-05 15:34:51,2025-06-05 16:19:51,Perte de communication,Low,Usure,8.0,0,Clôturé
+INC-00058,AST-0027,2025-06-26 04:17:06,,Signal instable,Medium,Maintenance insuffisante,15.0,1,En cours
+INC-00059,AST-0008,2025-03-02 10:06:35,2025-03-02 10:50:35,Perte de communication,Low,Maintenance insuffisante,1.0,1,Clôturé
+INC-00060,AST-0040,2025-06-14 16:06:14,2025-06-14 18:59:14,Blocage aiguillage,High,Défaut mécanique,28.0,8,Clôturé
+INC-00061,AST-0048,2025-05-15 01:14:39,2025-05-15 03:26:39,Surchauffe,High,Maintenance insuffisante,52.0,5,Clôturé
+INC-00062,AST-0034,2025-04-30 18:40:37,2025-04-30 19:10:37,Défaut capteur,Low,Usure,0.0,0,Clôturé
+INC-00063,AST-0099,2025-03-24 00:50:36,2025-03-24 05:00:36,Signal instable,Critical,Défaut mécanique,45.0,4,Clôturé
+INC-00064,AST-0044,2025-06-17 05:59:44,2025-06-17 06:28:44,Défaut capteur,Low,Maintenance insuffisante,,2,Clôturé
+INC-00065,AST-0035,2025-09-17 10:39:36,2025-09-17 11:57:36,Blocage aiguillage,High,Cause indéterminée,17.0,5,Clôturé
+INC-00066,AST-0066,2025-12-24 17:51:22,2025-12-24 18:16:22,Défaut capteur,Low,Conditions climatiques,9.0,1,Clôturé
+INC-00067,AST-0019,2025-06-12 05:11:23,,Perte de communication,Medium,Défaut mécanique,10.0,4,En cours
+INC-00068,AST-0097,2025-12-24 04:52:31,2025-12-24 06:07:31,Dégradation de signal,Medium,Usure,12.0,4,Clôturé
+INC-00069,AST-0012,2025-07-23 11:41:05,2025-07-23 12:05:05,Surchauffe,Low,Défaut mécanique,3.0,1,Clôturé
+INC-00070,AST-0119,2025-01-30 15:54:26,2025-01-30 16:28:26,Défaut capteur,Medium,Problème de communication,11.0,3,Clôturé
+INC-00071,AST-0094,2025-11-15 01:09:15,2025-11-15 01:47:15,Défaut alimentation,Medium,Usure,9.0,3,Clôturé
+INC-00072,AST-0027,2025-08-22 22:45:55,2025-08-23 00:42:55,Surchauffe,Medium,Usure,10.0,4,Clôturé
+INC-00073,AST-0002,2025-08-07 22:23:43,2025-08-08 01:17:43,Surchauffe,High,Problème de communication,56.0,7,Réouvert
+INC-00074,AST-0099,2025-05-06 12:31:08,2025-05-06 19:52:08,Signal instable,Critical,Défaut électrique,86.0,5,Clôturé
+INC-00075,AST-0087,2025-09-03 04:56:09,2025-09-03 05:51:09,Défaut capteur,Medium,Usure,16.0,1,Clôturé
+INC-00076,AST-0090,2025-06-25 12:08:33,,Dégradation de signal,Low,Défaut mécanique,1.0,2,En cours
+INC-00077,AST-0094,2025-11-29 03:54:43,2025-11-29 04:37:43,Défaut capteur,Low,Conditions climatiques,7.0,2,Clôturé
+INC-00078,AST-0012,2025-11-04 12:16:36,2025-11-04 13:26:36,Blocage aiguillage,High,Cause indéterminée,51.0,7,Clôturé
+INC-00079,AST-0045,2025-08-23 23:03:47,,Perte de communication,High,Conditions climatiques,21.0,8,En cours
+INC-00080,AST-0016,2025-05-14 09:04:19,2025-05-14 11:47:19,Défaut capteur,Critical,Maintenance insuffisante,52.0,4,Clôturé
+INC-00081,AST-0103,2025-06-20 00:12:10,2025-06-20 06:40:10,Défaut capteur,Critical,Problème de communication,50.0,9,Clôturé
+INC-00082,AST-0077,2025-04-20 20:45:33,2025-04-20 22:44:33,Signal instable,Medium,Maintenance insuffisante,24.0,1,Clôturé
+INC-00083,AST-0041,2025-09-09 09:19:23,2025-09-09 11:43:23,Perte de communication,High,Problème de communication,58.0,5,Clôturé
+INC-00084,AST-0010,2025-10-09 01:41:11,2025-10-09 05:15:11,Dégradation de signal,High,Défaut électrique,36.0,2,Clôturé
+INC-00085,AST-0040,2025-02-24 22:12:28,2025-02-25 02:50:28,Surchauffe,Critical,Maintenance insuffisante,114.0,10,Clôturé
+INC-00086,AST-0040,2025-10-03 06:48:42,2025-10-03 11:26:42,Défaut capteur,Critical,Conditions climatiques,112.0,9,Clôturé
+INC-00087,AST-0090,2025-09-18 05:56:15,2025-09-18 09:51:15,Défaut capteur,High,Usure,56.0,7,Clôturé
+INC-00088,AST-0079,2025-05-21 12:28:56,2025-05-21 12:52:56,Défaut alimentation,Low,Défaut électrique,5.0,1,Clôturé
+INC-00089,AST-0106,2025-02-23 10:12:07,2025-02-23 11:09:07,Dégradation de signal,Medium,Cause indéterminée,8.0,1,Clôturé
+INC-00090,AST-0058,2025-12-07 08:34:21,2025-12-07 10:07:21,Défaut capteur,High,Conditions climatiques,24.0,3,Clôturé
+INC-00091,AST-0016,2025-09-27 01:47:21,2025-09-27 05:11:21,Surchauffe,Critical,Conditions climatiques,35.0,10,Clôturé
+INC-00092,AST-0087,2025-10-07 11:01:28,2025-10-07 12:17:28,Défaut capteur,Medium,Défaut mécanique,29.0,4,Clôturé
+INC-00093,AST-0093,2025-04-03 21:12:43,2025-04-03 23:12:43,Blocage aiguillage,Medium,Cause indéterminée,11.0,3,Clôturé
+INC-00094,AST-0069,2025-08-10 12:41:38,2025-08-10 18:37:38,Dégradation de signal,Critical,Défaut mécanique,129.0,10,Clôturé
+INC-00095,AST-0094,2025-06-12 14:12:06,2025-06-12 17:54:06,Dégradation de signal,Critical,Problème de communication,47.0,8,Clôturé
+INC-00096,AST-0061,2025-07-06 15:25:46,,Perte de communication,Critical,,138.0,12,En cours
+INC-00097,AST-0064,2025-04-21 16:58:47,,Signal instable,Low,Conditions climatiques,8.0,0,En cours
+INC-00098,AST-0051,2025-02-05 14:49:56,,Dégradation de signal,Critical,Conditions climatiques,143.0,9,En cours
+INC-00099,AST-0004,2025-06-11 03:07:10,2025-06-11 03:44:10,Signal instable,Low,Défaut électrique,6.0,0,Clôturé
+INC-00100,AST-0016,2025-01-11 22:43:37,2025-01-12 00:08:37,Dégradation de signal,High,Maintenance insuffisante,56.0,4,Clôturé
+INC-00101,AST-0005,2025-02-23 10:31:16,2025-02-23 11:06:16,Surchauffe,Low,Cause indéterminée,2.0,2,Clôturé
+INC-00102,AST-0079,2025-08-27 23:27:41,2025-08-27 23:37:41,Perte de communication,Low,Défaut mécanique,,0,Clôturé
+INC-00103,AST-0040,2025-10-10 10:19:10,2025-10-10 15:55:10,Perte de communication,Critical,Cause indéterminée,66.0,7,Clôturé
+INC-00104,AST-0062,2025-01-19 13:03:25,2025-01-19 13:48:25,Dégradation de signal,Low,Problème de communication,7.0,0,Clôturé
+INC-00105,AST-0108,2025-12-18 12:34:49,2025-12-18 14:02:49,Perte de communication,Medium,Maintenance insuffisante,21.0,2,Clôturé
+INC-00106,AST-0032,2025-04-24 02:51:06,2025-04-24 04:29:06,Signal instable,Medium,Défaut électrique,23.0,4,Clôturé
+INC-00107,AST-0050,2025-09-17 12:12:51,2025-09-17 12:40:51,Perte de communication,Low,Problème de communication,8.0,2,Clôturé
+INC-00108,AST-0092,2025-07-17 03:23:07,2025-07-17 06:02:07,Dégradation de signal,High,Conditions climatiques,17.0,7,Clôturé
+INC-00109,AST-0030,2025-05-25 23:25:49,2025-05-25 23:31:49,Signal instable,Low,Cause indéterminée,1.0,1,Clôturé
+INC-00110,AST-0012,2025-09-13 04:39:24,2025-09-13 08:07:24,Surchauffe,High,Cause indéterminée,36.0,3,Clôturé
+INC-00111,AST-0037,2025-08-01 01:13:01,2025-08-01 01:29:01,Dégradation de signal,Low,Cause indéterminée,10.0,1,Réouvert
+INC-00112,AST-0021,2025-07-05 20:14:01,2025-07-05 21:48:01,Perte de communication,High,Maintenance insuffisante,44.0,2,Clôturé
+INC-00113,AST-0110,2025-01-18 00:18:14,2025-01-18 02:39:14,Signal instable,Critical,Défaut mécanique,95.0,10,Réouvert
+INC-00114,AST-0097,2025-07-30 21:24:46,2025-07-30 22:33:46,Dégradation de signal,High,Maintenance insuffisante,27.0,4,Clôturé
+INC-00115,AST-0078,2025-10-31 05:58:15,,Signal instable,Low,Usure,5.0,1,En cours
+INC-00116,AST-0105,2025-10-16 16:07:47,2025-10-16 17:16:47,Signal instable,Medium,Défaut électrique,20.0,4,Clôturé
+INC-00117,AST-0097,2025-11-06 15:17:22,2025-11-06 16:38:22,Surchauffe,High,Conditions climatiques,20.0,5,Clôturé
+INC-00118,AST-0025,2025-11-16 08:46:34,2025-11-16 09:43:34,Signal instable,Medium,Usure,7.0,3,Clôturé
+INC-00119,AST-0106,2025-04-30 00:44:54,2025-04-30 03:33:54,Défaut alimentation,High,Maintenance insuffisante,43.0,4,Clôturé
+INC-00120,AST-0066,2025-10-10 06:24:04,2025-10-10 08:54:04,Défaut capteur,High,Conditions climatiques,32.0,7,Réouvert
+INC-00121,AST-0097,2025-01-23 06:36:57,2025-01-23 07:21:57,Blocage aiguillage,Low,Défaut mécanique,8.0,2,Clôturé
+INC-00122,AST-0107,2025-01-13 02:15:05,2025-01-13 03:52:05,Surchauffe,Medium,Cause indéterminée,19.0,1,Clôturé
+INC-00123,AST-0040,2025-04-02 15:38:10,2025-04-02 20:45:10,Signal instable,Critical,Conditions climatiques,102.0,4,Clôturé
+INC-00124,AST-0016,2025-09-21 17:19:01,2025-09-21 19:53:01,Signal instable,High,Conditions climatiques,19.0,6,Clôturé
+INC-00125,AST-0030,2025-05-23 12:13:17,2025-05-23 12:35:17,Défaut alimentation,Low,Usure,0.0,2,Clôturé
+INC-00126,AST-0051,2025-07-21 01:44:08,2025-07-21 05:07:08,Perte de communication,High,Défaut mécanique,31.0,7,Clôturé
+INC-00127,AST-0099,2025-08-26 15:06:31,2025-08-26 18:11:31,Défaut alimentation,High,Usure,23.0,8,Clôturé
+INC-00128,AST-0103,2025-03-09 01:16:26,2025-03-09 07:03:26,Perte de communication,Critical,Cause indéterminée,117.0,9,Clôturé
+INC-00129,AST-0002,2025-10-03 13:23:48,2025-10-03 14:02:48,Signal instable,Low,Défaut mécanique,2.0,2,Clôturé
+INC-00130,AST-0062,2025-09-29 22:30:59,2025-09-29 23:36:59,Défaut capteur,Medium,Défaut électrique,8.0,2,Clôturé
+INC-00131,AST-0051,2025-04-02 22:32:28,2025-04-03 00:45:28,Signal instable,Critical,Problème de communication,103.0,9,Clôturé
+INC-00132,AST-0029,2025-08-03 05:43:19,2025-08-03 06:14:19,Perte de communication,Medium,Défaut mécanique,17.0,4,Clôturé
+INC-00133,AST-0016,2025-10-26 17:07:59,2025-10-26 20:34:59,Perte de communication,High,Défaut électrique,35.0,7,Clôturé
+INC-00134,AST-0041,2025-06-30 21:52:48,2025-07-01 02:48:48,Défaut alimentation,Critical,Cause indéterminée,129.0,12,Clôturé
+INC-00135,AST-0112,2025-03-12 16:01:09,2025-03-12 17:34:09,Blocage aiguillage,High,Problème de communication,18.0,8,Clôturé
+INC-00136,AST-0040,2025-03-01 10:12:27,2025-03-01 11:53:27,Signal instable,High,Maintenance insuffisante,29.0,4,Réouvert
+INC-00137,AST-0064,2025-07-21 12:28:40,2025-07-21 13:48:40,Signal instable,High,,55.0,6,Clôturé
+INC-00138,AST-0087,2025-08-31 17:37:50,2025-08-31 19:05:50,Perte de communication,Medium,Problème de communication,25.0,2,Clôturé
+INC-00139,AST-0045,2025-08-14 12:01:03,,Défaut capteur,Medium,Maintenance insuffisante,24.0,3,En cours
+INC-00140,AST-0117,2025-08-07 21:18:03,2025-08-07 21:24:03,Perte de communication,Low,Usure,10.0,2,Clôturé
+INC-00141,AST-0116,2025-03-23 20:52:35,,Défaut capteur,High,Maintenance insuffisante,16.0,5,En cours
+INC-00142,AST-0033,2025-07-31 21:09:02,2025-07-31 22:07:02,Blocage aiguillage,Medium,Défaut électrique,30.0,4,Clôturé
+INC-00143,AST-0061,2025-01-29 08:09:28,2025-01-29 09:49:28,Blocage aiguillage,High,Conditions climatiques,45.0,5,Clôturé
+INC-00144,AST-0038,2025-08-24 14:29:00,2025-08-24 14:54:00,Surchauffe,Low,Cause indéterminée,5.0,1,Clôturé
+INC-00145,AST-0036,2025-05-24 21:41:05,2025-05-24 22:14:05,Signal instable,Medium,Défaut électrique,19.0,1,Clôturé
+INC-00146,AST-0007,2025-04-07 06:46:17,2025-04-07 06:54:17,Signal instable,Low,Conditions climatiques,9.0,1,Clôturé
+INC-00147,AST-0075,2025-12-03 01:15:01,2025-12-03 03:38:01,Défaut capteur,High,Maintenance insuffisante,35.0,3,Clôturé
+INC-00148,AST-0061,2025-07-13 12:10:17,2025-07-13 18:09:17,Blocage aiguillage,Critical,Défaut mécanique,93.0,4,Clôturé
+INC-00149,AST-0009,2025-06-02 17:16:58,2025-06-02 19:17:58,Défaut alimentation,High,Problème de communication,37.0,2,Clôturé
+INC-00150,AST-0035,2025-07-12 04:44:53,,Surchauffe,Medium,Conditions climatiques,14.0,1,En cours
+INC-00151,AST-0108,2025-06-17 08:32:16,2025-06-17 08:53:16,Surchauffe,Low,Défaut mécanique,6.0,1,Clôturé
+INC-00152,AST-0031,2025-01-20 20:49:27,2025-01-20 22:38:27,Signal instable,High,Problème de communication,33.0,2,Clôturé
+INC-00153,AST-0019,2025-06-24 21:36:25,2025-06-24 23:47:25,Dégradation de signal,High,Problème de communication,58.0,6,Clôturé
+INC-00154,AST-0060,2025-02-07 13:08:12,2025-02-07 14:11:12,Défaut capteur,Medium,Défaut mécanique,29.0,2,Clôturé
+INC-00155,AST-0119,2025-07-17 17:21:56,2025-07-17 17:46:56,Perte de communication,Medium,Usure,,3,Clôturé
+INC-00156,AST-0031,2025-07-21 16:31:54,2025-07-21 20:06:54,Défaut capteur,High,Défaut électrique,35.0,6,Clôturé
+INC-00157,AST-0084,2025-06-02 14:36:07,2025-06-02 19:09:07,Défaut capteur,Critical,Défaut mécanique,94.0,12,Clôturé
+INC-00158,AST-0093,2025-10-03 05:56:01,2025-10-03 08:57:01,Dégradation de signal,High,Usure,38.0,4,Clôturé
+INC-00159,AST-0031,2025-06-11 18:26:12,2025-06-11 22:22:12,Surchauffe,High,Usure,53.0,5,Clôturé
+INC-00160,AST-0090,2025-09-12 14:33:02,2025-09-12 18:01:02,Défaut capteur,High,Défaut électrique,18.0,6,Clôturé
+INC-00161,AST-0045,2025-07-23 14:11:58,,Dégradation de signal,High,Cause indéterminée,39.0,3,En cours
+INC-00162,AST-0078,2025-04-05 01:26:08,2025-04-05 01:38:08,Défaut alimentation,Low,,7.0,1,Clôturé
+INC-00163,AST-0078,2025-06-10 09:04:01,,Défaut capteur,Medium,Cause indéterminée,24.0,4,En cours
+INC-00164,AST-0066,2025-10-13 18:30:01,2025-10-13 22:30:01,Défaut alimentation,High,Problème de communication,28.0,6,Clôturé
+INC-00165,AST-0013,2025-09-15 04:24:04,2025-09-15 05:32:04,Signal instable,Medium,Défaut électrique,19.0,3,Clôturé
+INC-00166,AST-0100,2025-09-20 11:33:06,2025-09-20 19:21:06,Surchauffe,Critical,Cause indéterminée,118.0,8,Clôturé
+INC-00167,AST-0040,2025-03-16 16:01:54,2025-03-16 20:23:54,Défaut capteur,Critical,Défaut mécanique,58.0,8,Clôturé
+INC-00168,AST-0025,2025-10-01 18:09:10,2025-10-01 19:59:10,Blocage aiguillage,Medium,Défaut mécanique,20.0,3,Clôturé
+INC-00169,AST-0008,2025-12-29 22:02:06,2025-12-30 00:12:06,Signal instable,High,,51.0,7,Clôturé
+INC-00170,AST-0073,2025-12-14 21:05:33,2025-12-15 02:01:33,Dégradation de signal,Critical,Cause indéterminée,48.0,8,Clôturé
+INC-00171,AST-0084,2025-10-05 08:16:45,2025-10-05 08:49:45,Surchauffe,Low,Défaut mécanique,7.0,0,Clôturé
+INC-00172,AST-0004,2025-07-29 03:54:36,2025-07-29 05:25:36,Surchauffe,Medium,Défaut mécanique,9.0,1,Clôturé
+INC-00173,AST-0063,2025-08-16 21:39:24,2025-08-16 21:47:24,Surchauffe,Low,Problème de communication,3.0,2,Clôturé
+INC-00174,AST-0030,2025-02-08 21:54:45,2025-02-08 22:29:45,Perte de communication,Low,Maintenance insuffisante,2.0,0,Réouvert
+INC-00175,AST-0080,2025-12-27 19:50:12,2025-12-27 21:33:12,Blocage aiguillage,Medium,Conditions climatiques,25.0,2,Clôturé
+INC-00176,AST-0023,2025-04-22 13:19:04,2025-04-22 15:01:04,Perte de communication,Medium,Cause indéterminée,7.0,2,Clôturé
+INC-00177,AST-0086,2025-10-08 19:56:42,,Défaut alimentation,Critical,,142.0,6,En cours
+INC-00178,AST-0048,2025-01-15 02:42:42,2025-01-15 08:05:42,Dégradation de signal,Critical,Conditions climatiques,53.0,15,Réouvert
+INC-00179,AST-0111,2025-12-26 15:18:56,2025-12-26 15:25:56,Perte de communication,Low,Défaut mécanique,9.0,2,Clôturé
+INC-00180,AST-0018,2025-05-11 02:49:07,,Défaut capteur,Medium,Problème de communication,20.0,2,En cours
+INC-00181,AST-0041,2025-07-01 18:16:11,2025-07-01 19:44:11,Signal instable,High,Défaut électrique,44.0,7,Clôturé
+INC-00182,AST-0016,2025-03-14 07:30:04,2025-03-14 07:56:04,Dégradation de signal,Low,Défaut mécanique,9.0,2,Clôturé
+INC-00183,AST-0110,2025-03-10 03:43:52,2025-03-10 11:10:52,Blocage aiguillage,Critical,Cause indéterminée,84.0,12,Clôturé
+INC-00184,AST-0106,2025-06-05 16:02:11,2025-06-05 19:36:11,Défaut alimentation,Critical,Conditions climatiques,71.0,7,Clôturé
+INC-00185,AST-0034,2025-05-29 23:10:20,2025-05-30 01:06:20,Signal instable,Medium,Défaut mécanique,14.0,1,Clôturé
+INC-00186,AST-0081,2025-05-20 15:16:06,2025-05-20 16:31:06,Surchauffe,High,Usure,44.0,4,Clôturé
+INC-00187,AST-0099,2025-09-24 10:40:10,2025-09-24 14:40:10,Dégradation de signal,High,Défaut mécanique,59.0,2,Clôturé
+INC-00188,AST-0068,2025-04-25 13:56:59,2025-04-25 14:15:59,Défaut alimentation,Low,Défaut électrique,7.0,0,Clôturé
+INC-00189,AST-0065,2025-08-24 05:53:46,2025-08-24 07:42:46,Défaut capteur,Medium,Conditions climatiques,29.0,2,Clôturé
+INC-00190,AST-0031,2025-09-22 05:14:46,2025-09-22 07:55:46,Défaut capteur,Critical,Conditions climatiques,97.0,15,Clôturé
+INC-00191,AST-0014,2025-12-23 05:20:25,2025-12-23 05:47:25,Dégradation de signal,Medium,Problème de communication,21.0,2,Clôturé
+INC-00192,AST-0107,2025-02-28 04:43:31,2025-02-28 06:09:31,Blocage aiguillage,Medium,Usure,26.0,2,Clôturé
+INC-00193,AST-0107,2025-07-09 20:12:24,2025-07-09 20:49:24,Blocage aiguillage,Low,Cause indéterminée,0.0,1,Clôturé
+INC-00194,AST-0078,2025-06-11 08:02:15,2025-06-11 08:29:15,Défaut capteur,Medium,Conditions climatiques,26.0,3,Clôturé
+INC-00195,AST-0041,2025-06-03 18:30:34,2025-06-03 19:30:34,Surchauffe,High,Défaut électrique,52.0,2,Clôturé
+INC-00196,AST-0043,2025-05-14 19:14:30,2025-05-14 20:43:30,Perte de communication,Medium,Usure,20.0,1,Clôturé
+INC-00197,AST-0089,2025-03-11 21:32:51,2025-03-11 23:30:51,Surchauffe,Medium,Maintenance insuffisante,25.0,4,Clôturé
+INC-00198,AST-0107,2025-12-13 03:49:52,2025-12-13 04:57:52,Blocage aiguillage,Medium,Usure,26.0,2,Clôturé
+INC-00199,AST-0106,2025-05-16 01:27:01,,Blocage aiguillage,Medium,Problème de communication,9.0,2,En cours
+INC-00200,AST-0095,2025-10-21 16:06:10,2025-10-21 16:30:10,Blocage aiguillage,Low,Maintenance insuffisante,8.0,1,Clôturé
+INC-00201,AST-0079,2025-11-16 18:16:31,,Signal instable,Low,Défaut électrique,4.0,0,En cours
+INC-00202,AST-0013,2025-10-09 13:42:46,2025-10-09 14:50:46,Dégradation de signal,High,Maintenance insuffisante,41.0,6,Clôturé
+INC-00203,AST-0021,2025-12-10 05:12:31,2025-12-10 09:15:31,Défaut alimentation,Critical,Usure,42.0,13,Clôturé
+INC-00204,AST-0107,2025-08-21 03:45:32,2025-08-21 04:57:32,Défaut alimentation,High,Maintenance insuffisante,17.0,5,Clôturé
+INC-00205,AST-0074,2025-07-29 14:55:33,2025-07-29 15:03:33,Défaut alimentation,Low,Problème de communication,4.0,0,Clôturé
+INC-00206,AST-0002,2025-10-12 02:14:13,2025-10-12 03:47:13,Défaut capteur,Medium,Cause indéterminée,26.0,3,Clôturé
+INC-00207,AST-0015,2025-12-07 07:19:10,2025-12-07 07:57:10,Défaut alimentation,Low,Conditions climatiques,4.0,1,Clôturé
+INC-00208,AST-0082,2025-08-18 18:44:14,2025-08-18 20:28:14,Surchauffe,High,Maintenance insuffisante,42.0,6,Clôturé
+INC-00209,AST-0002,2025-05-14 18:10:43,2025-05-15 01:53:43,Blocage aiguillage,Critical,Cause indéterminée,97.0,9,Clôturé
+INC-00210,AST-0021,2025-06-08 13:15:04,2025-06-08 14:23:04,Défaut alimentation,Medium,Cause indéterminée,22.0,4,Clôturé
+INC-00211,AST-0067,2025-03-29 12:21:48,2025-03-29 14:11:48,Défaut alimentation,Medium,Cause indéterminée,19.0,1,Clôturé
+INC-00212,AST-0086,2025-06-11 18:08:04,2025-06-11 19:42:04,Blocage aiguillage,High,Défaut électrique,31.0,3,Clôturé
+INC-00213,AST-0080,2025-01-31 16:59:23,2025-01-31 22:08:23,Perte de communication,Critical,Problème de communication,122.0,7,Clôturé
+INC-00214,AST-0029,2025-05-27 11:27:37,2025-05-27 15:01:37,Perte de communication,High,Cause indéterminée,19.0,3,Clôturé
+INC-00215,AST-0087,2025-08-17 04:40:36,,Défaut alimentation,High,Conditions climatiques,28.0,8,En cours
+INC-00216,AST-0031,2025-04-28 17:55:01,2025-04-28 20:02:01,Défaut alimentation,Critical,Défaut électrique,124.0,5,Clôturé
+INC-00217,AST-0041,2025-10-20 22:52:19,2025-10-21 00:54:19,Surchauffe,High,Problème de communication,60.0,3,Clôturé
+INC-00218,AST-0092,2025-04-03 22:43:34,2025-04-04 00:55:34,Blocage aiguillage,High,Conditions climatiques,49.0,7,Clôturé
+INC-00219,AST-0080,2025-04-12 13:55:51,2025-04-12 15:18:51,Blocage aiguillage,Medium,Usure,30.0,4,Clôturé
+INC-00220,AST-0102,2025-05-05 08:47:25,,Signal instable,High,Conditions climatiques,17.0,6,En cours
+INC-00221,AST-0081,2025-10-15 20:58:22,2025-10-15 21:19:22,Défaut capteur,Low,Problème de communication,9.0,2,Clôturé
+INC-00222,AST-0070,2025-03-01 04:34:38,2025-03-01 04:53:38,Blocage aiguillage,Low,Problème de communication,3.0,1,Clôturé
+INC-00223,AST-0014,2025-09-23 23:13:59,2025-09-24 01:10:59,Dégradation de signal,Medium,Conditions climatiques,28.0,4,Clôturé
+INC-00224,AST-0045,2025-10-12 13:55:56,2025-10-12 17:21:56,Défaut alimentation,Critical,Maintenance insuffisante,99.0,11,Clôturé
+INC-00225,AST-0034,2025-12-12 09:28:41,,Perte de communication,High,Problème de communication,17.0,8,En cours
+INC-00226,AST-0032,2025-11-14 16:16:28,2025-11-14 17:17:28,Blocage aiguillage,High,Défaut électrique,55.0,3,Clôturé
+INC-00227,AST-0118,2025-02-28 15:41:54,2025-02-28 16:18:54,Blocage aiguillage,Low,Défaut mécanique,0.0,2,Clôturé
+INC-00228,AST-0048,2025-12-29 16:36:48,2025-12-29 22:43:48,Surchauffe,Critical,Conditions climatiques,32.0,4,Clôturé
+INC-00229,AST-0106,2025-06-09 17:57:10,2025-06-09 18:35:10,Surchauffe,Low,Défaut mécanique,8.0,1,Clôturé
+INC-00230,AST-0078,2025-11-12 19:10:28,2025-11-12 20:25:28,Dégradation de signal,Medium,Défaut électrique,8.0,1,Clôturé
+INC-00231,AST-0096,2025-04-04 13:59:32,2025-04-04 14:37:32,Signal instable,Low,Cause indéterminée,5.0,1,Clôturé
+INC-00232,AST-0061,2025-01-31 16:30:45,2025-01-31 17:41:45,Blocage aiguillage,Medium,Problème de communication,12.0,2,Clôturé
+INC-00233,AST-0072,2025-11-18 14:05:52,2025-11-18 21:39:52,Dégradation de signal,Critical,Maintenance insuffisante,127.0,4,Clôturé
+INC-00234,AST-0061,2025-05-28 06:59:48,2025-05-28 08:19:48,Perte de communication,Medium,Maintenance insuffisante,5.0,2,Clôturé
+INC-00235,AST-0027,2025-11-25 07:02:41,,Défaut capteur,High,Cause indéterminée,21.0,6,En cours
+INC-00236,AST-0089,2025-03-31 05:34:44,2025-03-31 06:15:44,Blocage aiguillage,Low,Défaut mécanique,0.0,0,Clôturé
+INC-00237,AST-0035,2025-04-19 21:15:57,2025-04-20 00:39:57,Surchauffe,High,Usure,26.0,8,Clôturé
+INC-00238,AST-0004,2025-03-22 10:51:12,2025-03-22 13:32:12,Perte de communication,High,Défaut mécanique,25.0,6,Clôturé
+INC-00239,AST-0080,2025-11-21 03:30:25,2025-11-21 11:16:25,Défaut capteur,Critical,Défaut mécanique,79.0,15,Clôturé
+INC-00240,AST-0024,2025-09-25 16:50:23,2025-09-25 18:14:23,Surchauffe,Medium,Défaut mécanique,,1,Clôturé
+INC-00241,AST-0111,2025-11-22 17:00:51,2025-11-22 17:43:51,Dégradation de signal,Low,Problème de communication,9.0,1,Réouvert
+INC-00242,AST-0114,2025-05-07 18:03:03,2025-05-07 18:25:03,Dégradation de signal,Low,Conditions climatiques,7.0,0,Clôturé
+INC-00243,AST-0109,2025-05-26 19:13:59,2025-05-26 21:00:59,Défaut capteur,Medium,Maintenance insuffisante,17.0,1,Clôturé
+INC-00244,AST-0046,2025-04-25 17:08:10,2025-04-25 18:26:10,Perte de communication,High,Défaut mécanique,24.0,5,Clôturé
+INC-00245,AST-0003,2025-09-04 04:23:04,2025-09-04 04:52:04,Signal instable,Low,Défaut mécanique,1.0,0,Clôturé
+INC-00246,AST-0110,2025-04-30 17:15:39,2025-04-30 19:24:39,Perte de communication,High,Défaut électrique,20.0,3,Clôturé
+INC-00247,AST-0051,2025-08-05 07:28:36,2025-08-05 10:12:36,Perte de communication,High,Usure,20.0,4,Clôturé
+INC-00248,AST-0116,2025-08-20 19:44:24,2025-08-20 20:45:24,Dégradation de signal,Medium,Conditions climatiques,5.0,3,Clôturé
+INC-00249,AST-0116,2025-10-30 14:22:56,2025-10-30 15:02:56,Défaut alimentation,Low,Problème de communication,8.0,0,Clôturé
+INC-00250,AST-0102,2025-03-07 19:52:14,2025-03-07 20:16:14,Signal instable,Low,Conditions climatiques,2.0,0,Clôturé
+INC-00251,AST-0038,2025-04-18 04:09:03,2025-04-18 05:30:03,Dégradation de signal,Medium,Usure,16.0,3,Réouvert
+INC-00252,AST-0048,2025-10-07 23:16:11,2025-10-08 06:20:11,Défaut capteur,Critical,Défaut électrique,88.0,5,Clôturé
+INC-00253,AST-0102,2025-01-03 15:04:35,,Dégradation de signal,High,Problème de communication,39.0,8,En cours
+INC-00254,AST-0040,2025-06-20 23:10:30,2025-06-21 02:56:30,Défaut capteur,High,Défaut électrique,34.0,4,Clôturé
+INC-00255,AST-0023,2025-09-28 00:35:38,2025-09-28 01:00:38,Défaut alimentation,Low,Conditions climatiques,5.0,1,Clôturé
+INC-00256,AST-0069,2025-09-03 19:04:42,2025-09-03 20:37:42,Dégradation de signal,Medium,Défaut électrique,15.0,4,Clôturé
+INC-00257,AST-0110,2025-11-02 04:48:25,2025-11-02 06:17:25,Défaut capteur,High,Défaut électrique,52.0,6,Clôturé
+INC-00258,AST-0086,2025-10-26 02:43:02,2025-10-26 05:41:02,Surchauffe,High,Défaut électrique,43.0,8,Clôturé
+INC-00259,AST-0070,2025-09-27 01:41:34,2025-09-27 02:12:34,Surchauffe,Low,Conditions climatiques,2.0,2,Clôturé
+INC-00260,AST-0014,2025-04-09 03:09:50,2025-04-09 05:57:50,Dégradation de signal,High,Conditions climatiques,19.0,5,Réouvert
+INC-00261,AST-0076,2025-07-06 02:47:28,2025-07-06 06:03:28,Défaut capteur,High,Cause indéterminée,59.0,5,Clôturé
+INC-00262,AST-0120,2025-11-04 02:03:11,,Dégradation de signal,Critical,Problème de communication,106.0,14,En cours
+INC-00263,AST-0019,2025-02-12 11:23:48,2025-02-12 15:11:48,Surchauffe,High,Défaut mécanique,25.0,7,Clôturé
+INC-00264,AST-0064,2025-08-07 17:35:36,2025-08-08 01:21:36,Surchauffe,Critical,Conditions climatiques,126.0,9,Réouvert
+INC-00265,AST-0106,2025-06-17 04:08:11,2025-06-17 04:40:11,Signal instable,Medium,Défaut électrique,21.0,2,Clôturé
+INC-00266,AST-0091,2025-06-01 21:38:04,2025-06-01 23:24:04,Défaut capteur,Medium,Maintenance insuffisante,21.0,2,Clôturé
+INC-00267,AST-0086,2025-01-10 12:56:25,2025-01-10 15:11:25,Blocage aiguillage,High,Usure,22.0,8,Réouvert
+INC-00268,AST-0087,2025-02-25 00:30:30,2025-02-25 01:33:30,Blocage aiguillage,Medium,Cause indéterminée,11.0,4,Clôturé
+INC-00269,AST-0045,2025-02-07 21:54:45,2025-02-08 01:52:45,Blocage aiguillage,High,Défaut mécanique,19.0,4,Clôturé
+INC-00270,AST-0037,2025-10-04 00:56:25,,Surchauffe,Low,Usure,10.0,0,En cours
+INC-00271,AST-0097,2025-10-15 13:51:44,2025-10-15 14:33:44,Défaut capteur,Medium,Défaut électrique,15.0,4,Réouvert
+INC-00272,AST-0098,2025-04-01 01:03:01,2025-04-01 02:43:01,Défaut alimentation,Medium,Défaut électrique,25.0,4,Clôturé
+INC-00273,AST-0104,2025-10-14 08:57:27,2025-10-14 09:42:27,Blocage aiguillage,Medium,Problème de communication,18.0,4,Clôturé
+INC-00274,AST-0109,2025-03-25 10:02:41,2025-03-25 10:11:41,Défaut capteur,Low,Usure,8.0,0,Clôturé
+INC-00275,AST-0062,2025-03-18 12:51:55,2025-03-18 13:44:55,Surchauffe,Medium,Cause indéterminée,20.0,3,Clôturé
+INC-00276,AST-0061,2025-08-26 09:48:26,2025-08-26 10:22:26,Signal instable,Medium,Défaut mécanique,19.0,2,Clôturé
+INC-00277,AST-0097,2025-10-02 04:17:18,2025-10-02 11:31:18,Défaut capteur,Critical,Usure,116.0,6,Clôturé
+INC-00278,AST-0080,2025-04-03 15:39:32,2025-04-03 16:22:32,Signal instable,Medium,Maintenance insuffisante,9.0,4,Clôturé
+INC-00279,AST-0086,2025-02-23 13:00:58,2025-02-23 15:48:58,Défaut alimentation,High,Conditions climatiques,55.0,6,Clôturé
+INC-00280,AST-0096,2025-09-08 14:15:35,2025-09-08 17:43:35,Défaut capteur,Critical,Défaut électrique,92.0,8,Clôturé
+INC-00281,AST-0106,2025-05-03 04:05:53,2025-05-03 11:22:53,Perte de communication,Critical,Cause indéterminée,75.0,4,Clôturé
+INC-00282,AST-0041,2025-03-17 18:43:45,2025-03-18 01:30:45,Défaut capteur,Critical,Maintenance insuffisante,93.0,10,Clôturé
+INC-00283,AST-0046,2025-06-11 09:57:23,2025-06-11 12:50:23,Blocage aiguillage,High,,20.0,6,Clôturé
+INC-00284,AST-0014,2025-10-23 13:33:42,2025-10-23 13:40:42,Signal instable,Low,Défaut électrique,8.0,1,Clôturé
+INC-00285,AST-0072,2025-06-27 14:32:39,2025-06-27 17:38:39,Défaut capteur,High,Problème de communication,22.0,6,Clôturé
+INC-00286,AST-0007,2025-10-29 00:34:37,2025-10-29 01:40:37,Défaut capteur,Medium,Cause indéterminée,29.0,1,Clôturé
+INC-00287,AST-0057,2025-06-21 09:50:04,2025-06-21 11:04:04,Perte de communication,Medium,Maintenance insuffisante,25.0,2,Clôturé
+INC-00288,AST-0066,2025-01-13 12:24:32,,Dégradation de signal,Medium,Cause indéterminée,7.0,4,En cours
+INC-00289,AST-0036,2025-02-15 14:07:01,2025-02-15 16:07:01,Défaut alimentation,High,,52.0,7,Clôturé
+INC-00290,AST-0073,2025-10-04 00:42:25,2025-10-04 03:31:25,Défaut alimentation,High,Problème de communication,23.0,8,Clôturé
+INC-00291,AST-0005,2025-03-22 08:50:45,2025-03-22 12:15:45,Signal instable,High,Problème de communication,32.0,6,Clôturé
+INC-00292,AST-0007,2025-05-06 16:40:13,2025-05-06 21:09:13,Signal instable,Critical,Problème de communication,64.0,12,Réouvert
+INC-00293,AST-0099,2025-09-21 19:31:42,2025-09-21 22:40:42,Dégradation de signal,Critical,Cause indéterminée,82.0,4,Réouvert
+INC-00294,AST-0045,2025-12-03 17:28:09,2025-12-03 21:27:09,Dégradation de signal,High,Défaut électrique,30.0,3,Clôturé
+INC-00295,AST-0018,2025-11-18 18:00:36,2025-11-18 19:46:36,Blocage aiguillage,Medium,Conditions climatiques,9.0,3,Clôturé
+INC-00296,AST-0064,2025-05-26 16:51:34,2025-05-26 18:32:34,Dégradation de signal,Medium,Cause indéterminée,7.0,4,Clôturé
+INC-00297,AST-0094,2025-04-19 01:15:04,,Blocage aiguillage,Medium,Conditions climatiques,15.0,1,En cours
+INC-00298,AST-0029,2025-11-26 00:10:18,,Surchauffe,High,Maintenance insuffisante,59.0,4,En cours
+INC-00299,AST-0076,2025-11-06 00:15:20,2025-11-06 02:10:20,Blocage aiguillage,High,Cause indéterminée,28.0,5,Clôturé
+INC-00300,AST-0013,2025-11-18 16:43:19,2025-11-18 18:13:19,Défaut capteur,Medium,Défaut électrique,23.0,4,Clôturé
