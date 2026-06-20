@@ -2,12 +2,11 @@
 
 ## Présentation générale
 
-Ce projet propose une chaîne d’analyse de données pour la supervision ferroviaire et le suivi de maintenance des équipements critiques.
+Ce projet propose une chaîne d’analyse de données dédiée à la supervision ferroviaire et au suivi de la maintenance des équipements critiques.
 
 Il a été réalisé dans le prolongement d’un stage d’observation à l’ONCF, autour des problématiques de supervision, de disponibilité, de continuité de service et de maintenance des installations techniques ferroviaires.
 
 L’objectif est de transformer des données de supervision, d’incidents et de maintenance en indicateurs exploitables pour l’analyse de la fiabilité des équipements, l’identification des actifs critiques et l’aide à la décision opérationnelle.
-
 
 ## Contexte et motivation
 
@@ -24,8 +23,6 @@ La disponibilité de ces équipements est essentielle pour garantir :
 
 Dans ce contexte, l’analyse des données de supervision permet de mieux comprendre les incidents, de suivre les tendances, de prioriser les équipements à surveiller et d’appuyer les décisions de maintenance.
 
----
-
 ## Problématique
 
 La problématique traitée dans ce projet est la suivante :
@@ -33,8 +30,6 @@ La problématique traitée dans ce projet est la suivante :
 ```text
 Comment exploiter des données de supervision et de maintenance ferroviaire pour identifier les équipements critiques, suivre leur disponibilité, prioriser les interventions et améliorer la continuité de service ?
 ```
-
----
 
 ## Objectifs du projet
 
@@ -46,8 +41,6 @@ Le projet vise à :
 - produire des visualisations pour faciliter l’analyse ;
 - développer un dashboard interactif de supervision ;
 - ajouter un module simple de prédiction du risque d’incident grave par équipement.
-
----
 
 ## Données utilisées
 
@@ -82,8 +75,6 @@ Système de communication
 Capteur de présence
 ```
 
----
-
 ### incidents.csv
 
 Ce fichier contient l’historique des incidents techniques.
@@ -115,8 +106,6 @@ Surchauffe
 Dégradation de signal
 ```
 
----
-
 ### maintenance.csv
 
 Ce fichier contient les interventions de maintenance.
@@ -145,8 +134,6 @@ Remplacement
 Diagnostic
 ```
 
----
-
 ### supervision_logs.csv
 
 Ce fichier contient des logs de supervision simples.
@@ -174,37 +161,23 @@ Maintenance
 Out of Service
 ```
 
----
-
 ## Architecture du projet
 
 Le projet suit une architecture simple et structurée.
 
-
-Nettoyage et standardisation des données
-        |
-        v
-Calcul des KPI
-        |
-        v
-Score de criticité des équipements
-        |
-        v
-Module de prédiction du risque d’incident
-        |
-        v
-Visualisations
-        |
-        v
-Dashboard Streamlit
+```mermaid
+flowchart TD
+    A[Données brutes] --> B[Nettoyage et standardisation]
+    B --> C[Calcul des KPI]
+    C --> D[Score de criticité des équipements]
+    D --> E[Module de prédiction du risque d’incident]
+    E --> F[Visualisations]
+    F --> G[Dashboard Streamlit]
 ```
 
 Cette architecture permet de passer de données brutes à des indicateurs exploitables pour la supervision et l’aide à la décision.
 
----
-
 ## Fonctionnement du pipeline
-
 
 ### 1. Nettoyage des données
 
@@ -225,8 +198,6 @@ Les traitements réalisés incluent :
 - création de variables utiles comme l’âge des équipements.
 
 Les fichiers propres sont sauvegardés dans `data/processed/`.
-
----
 
 ### 2. Calcul des KPI
 
@@ -270,8 +241,6 @@ KPI opérationnels :
 - retard total par ligne ;
 - zones les plus critiques ;
 - équipements les plus impactants.
-
----
 
 ## Score de criticité
 
@@ -320,8 +289,6 @@ High
 Critical
 ```
 
----
-
 ## Module de prévention des incidents
 
 Le projet contient également un module simple de machine learning pour estimer le risque d’incident grave par équipement.
@@ -361,8 +328,6 @@ predicted_risk_category
 
 Ce module n’a pas vocation à remplacer une expertise métier. Il sert d’outil indicatif pour prioriser la surveillance des équipements.
 
----
-
 ## Visualisations
 
 Le script suivant génère plusieurs figures :
@@ -399,8 +364,6 @@ outputs/figures/06_retard_total_par_ligne.png
 outputs/figures/07_score_criticite_par_equipement.png
 ```
 
----
-
 ## Dashboard Streamlit
 
 Le projet contient un dashboard interactif développé avec Streamlit.
@@ -430,11 +393,9 @@ Des filtres permettent d’analyser les résultats par :
 - station ;
 - type d’équipement.
 
----
-
 ## Résultats obtenus sur le jeu de données fourni
 
-Sur le jeu de données , le pipeline produit les résultats globaux suivants :
+Sur le jeu de données fourni, le pipeline produit les résultats globaux suivants :
 
 ```text
 Nombre d’équipements : 120
@@ -451,8 +412,6 @@ Retard moyen par incident : 35.4 minutes
 ```
 
 Ces résultats servent à illustrer le fonctionnement de la chaîne d’analyse et ne doivent pas être interprétés comme des mesures réelles d’exploitation.
-
----
 
 ## Structure du dépôt
 
@@ -498,7 +457,6 @@ Ces résultats servent à illustrer le fonctionnement de la chaîne d’analyse 
 │       └── risk_model_feature_importance.csv
 │
 ├── scripts/
-│   
 │   ├── clean_data.py
 │   ├── compute_kpis.py
 │   ├── generate_figures.py
@@ -509,15 +467,13 @@ Ces résultats servent à illustrer le fonctionnement de la chaîne d’analyse 
 └── README.md
 ```
 
----
-
 ## Installation
 
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Essalmy7/railway-supervision-analytics.git
-cd railway-supervision-analytics
+git clone https://github.com/Essalmy7/ONCF_railway-supervision-analytics.git
+cd ONCF_railway-supervision-analytics
 ```
 
 ### 2. Créer un environnement virtuel
@@ -543,8 +499,6 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
-
----
 
 ## Exécution du projet
 
@@ -572,8 +526,6 @@ Lancer ensuite le dashboard :
 streamlit run dashboard/app.py
 ```
 
----
-
 ## Notebook d’analyse exploratoire
 
 Le notebook suivant permet d’explorer les données et les résultats :
@@ -592,8 +544,6 @@ Il couvre notamment :
 - l’analyse des équipements critiques ;
 - la synthèse des principaux enseignements.
 
----
-
 ## Compétences mobilisées
 
 Ce projet met en évidence plusieurs compétences :
@@ -611,8 +561,6 @@ Ce projet met en évidence plusieurs compétences :
 - interprétation des résultats pour l’aide à la décision ;
 - compréhension des enjeux de supervision industrielle.
 
----
-
 ## Limites du projet
 
 Le projet présente certaines limites :
@@ -621,8 +569,6 @@ Le projet présente certaines limites :
 - le module de prédiction reste volontairement simple ;
 - le modèle ne prend pas en compte des contraintes opérationnelles réelles plus complexes ;
 - le dashboard est local et n’est pas déployé en production.
-
----
 
 ## Améliorations possibles
 
@@ -637,10 +583,6 @@ Les améliorations futures peuvent inclure :
 - ajouter des tests automatiques de qualité des données ;
 - automatiser l’exécution complète du pipeline ;
 - intégrer une analyse de tendance pour la maintenance préventive.
-
----
-
-
 
 ## Auteur
 
